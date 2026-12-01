@@ -2,11 +2,11 @@
 
 Generated automatically from the ledger. Every miss is included.
 
-- Predictions made: **84**
-- Resolved (scored): **60**  ·  Void: **0**  ·  Pending: **24**
-- Leaned the right way: **37/59** (excluding exact 50% calls)
-- Brier score: **0.2447** (0 = perfect, 0.25 = coin flip, lower is better)
-- Dumb-baseline Brier: **0.2345** — NOT beating the naive rule
+- Predictions made: **89**
+- Resolved (scored): **69**  ·  Void: **0**  ·  Pending: **20**
+- Leaned the right way: **42/68** (excluding exact 50% calls)
+- Brier score: **0.2399** (0 = perfect, 0.25 = coin flip, lower is better)
+- Dumb-baseline Brier: **0.2263** — NOT beating the naive rule
 
 ## Calibration
 
@@ -14,26 +14,27 @@ When I say X%, does it happen X% of the time?
 
 | Confidence band | Predictions | Stated | Actually true |
 |---|---|---|---|
-| 10–19% | 4 | 13.8% | 50.0% |
-| 20–29% | 15 | 24.5% | 40.0% |
-| 30–39% | 20 | 34.0% | 35.0% |
-| 40–49% | 10 | 41.8% | 50.0% |
+| 10–19% | 6 | 14.8% | 33.3% |
+| 20–29% | 18 | 24.3% | 38.9% |
+| 30–39% | 21 | 34.1% | 38.1% |
+| 40–49% | 12 | 41.9% | 58.3% |
 | 50–59% | 4 | 53.8% | 100.0% |
 | 60–69% | 2 | 61.0% | 50.0% |
 | 70–79% | 1 | 70.0% | 100.0% |
-| 80–89% | 4 | 82.8% | 75.0% |
+| 80–89% | 5 | 82.2% | 80.0% |
 
 ## By topic
 
 | Topic | Resolved | Brier | Baseline Brier |
 |---|---|---|---|
 | economy | 3 | 0.1283 | 0.1842 |
-| market:gas | 2 | 0.4685 | 0.3663 |
+| market:gas | 5 | 0.2093 | 0.1511 |
 | anthropic | 1 | 0.09 | 0.09 |
-| market:weather | 47 | 0.2465 | 0.2389 |
+| market:weather | 52 | 0.2508 | 0.2395 |
 | google | 1 | 0.2025 | 0.36 |
 | policy | 1 | 0.16 | 0.09 |
 | openai | 1 | 0.81 | 0.7225 |
+| market:economy | 1 | 0.3025 | 0.2916 |
 | apple | 2 | 0.1363 | 0.085 |
 | health | 2 | 0.1213 | 0.0625 |
 
@@ -41,8 +42,8 @@ When I say X%, does it happen X% of the time?
 
 Simulated $100 trades at the real Kalshi ask price when the prediction was locked, including Kalshi's taker fee. No real money. Rules are in PROTOCOL.md.
 
-- Trades: **23**  ·  Settled: **19**  ·  Open: **4**
-- Settled P&L: **-$279.28** on $1,952.28 risked (-14.3%)
+- Trades: **23**  ·  Settled: **20**  ·  Open: **3**
+- Settled P&L: **-$385.75** on $2,058.75 risked (-18.7%)
 
 | # | Market | Side | Price | Contracts | Fee | Cost | Result | P&L |
 |---|---|---|---|---|---|---|---|---|
@@ -56,7 +57,7 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 | 41 | [KXHIGHLAX-26NOV23 69° to 70°](https://kalshi.com/markets/kxhighlax) | NO | 53¢ | 188 | $3.28 | $102.92 | false | +$85.08 |
 | 42 | [KXHIGHTBOS-26NOV23 68° to 69°](https://kalshi.com/markets/kxhightbos) | NO | 72¢ | 138 | $1.95 | $101.31 | true | -$101.31 |
 | 43 | [KXHIGHPHIL-26NOV23 67° to 68°](https://kalshi.com/markets/kxhighphil) | NO | 55¢ | 181 | $3.14 | $102.69 | false | +$78.31 |
-| 44 | [KXAAAGASM-26NOV30 Above 3.55](https://kalshi.com/markets/kxaaagasm) | YES | 7¢ | 1428 | $6.51 | $106.47 | open | — |
+| 44 | [KXAAAGASM-26NOV30 Above 3.55](https://kalshi.com/markets/kxaaagasm) | YES | 7¢ | 1428 | $6.51 | $106.47 | false | -$106.47 |
 | 48 | [KXHIGHTATL-26NOV24 60° or below](https://kalshi.com/markets/kxhightatl) | YES | 31¢ | 322 | $4.83 | $104.65 | false | -$104.65 |
 | 49 | [KXHIGHNY-26NOV24 51° to 52°](https://kalshi.com/markets/kxhighny) | NO | 62¢ | 161 | $2.66 | $102.48 | true | -$102.48 |
 | 55 | [KXHIGHTSEA-26NOV25 57° to 58°](https://kalshi.com/markets/kxhightsea) | NO | 59¢ | 169 | $2.87 | $102.58 | false | +$66.42 |
@@ -74,6 +75,15 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 
 | # | Claim | By | Confidence | Outcome |
 |---|---|---|---|---|
+| 78 | Kalshi KXHIGHTATL-26NOV29-B63.5 "63° to 64°" settles YES (official high for Atlanta on Nov 29, 2026 is 63 or 64F). | claude | 25% | ✅ false |
+| 77 | Kalshi KXHIGHMIA-26NOV29-B79.5 "79° to 80°" settles YES (official high for Miami on Nov 29, 2026 is 79 or 80F). | claude | 40% | ❌ true |
+| 76 | Kalshi KXHIGHCHI-26NOV29-B48.5 "48° to 49°" settles YES (official high for Chicago (Midway) on Nov 29, 2026 is 48 or 49F). | claude | 23% | ❌ true |
+| 75 | Kalshi KXHIGHTBOS-26NOV29-B53.5 "53° to 54°" settles YES (official high for Boston on Nov 29, 2026 is 53 or 54F). | claude | 18% | ✅ false |
+| 74 | Kalshi KXHIGHLAX-26NOV29-B72.5 "72° to 73°" settles YES (official high for Los Angeles (LAX) on Nov 29, 2026 is 72 or 73F). | claude | 36% | ❌ true |
+| 51 | Kalshi KXAAAGASW-26NOV30-3.5600 "Above 3.5600" settles YES (AAA national average regular gas price on Nov 30, 2026 is strictly above $3.5600). | claude | 21% | ✅ false |
+| 44 | Kalshi KXAAAGASM-26NOV30-3.55 "Above 3.55" settles YES (AAA national average regular gas price on Nov 30, 2026 is strictly above $3.55). | claude | 16% | ✅ false |
+| 24 | Kalshi KXAAAGASM-26NOV30-3.45 "Above 3.45" settles YES (AAA national average regular gas price on Nov 30, 2026 is strictly above $3.45). | claude | 80% | ✅ true |
+| 21 | Kalshi KXAAAGASM-26NOV30 "Above 3.50" settles YES (US average regular gas price at end of November 2026 is above $3.50). | claude | 45% | ❌ true |
 | 73 | Kalshi KXHIGHTMIN-26NOV28-B48.5 "48° to 49°" settles YES (official high for Minneapolis on Nov 28, 2026 is 48 or 49F). | claude | 31% | ✅ false |
 | 72 | Kalshi KXHIGHTHOU-26NOV28-B77.5 "77° to 78°" settles YES (official high for Houston on Nov 28, 2026 is 77 or 78F). | claude | 28% | ❌ true |
 | 71 | Kalshi KXHIGHAUS-26NOV28-B73.5 "73° to 74°" settles YES (official high for Austin on Nov 28, 2026 is 73 or 74F). | claude | 35% | ✅ false |
@@ -139,22 +149,17 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 
 | # | Claim | By | Confidence | Deadline (UTC) |
 |---|---|---|---|---|
-| 21 | Kalshi KXAAAGASM-26NOV30 "Above 3.50" settles YES (US average regular gas price at end of November 2026 is above $3.50). | claude | 45% | 2026-12-01 |
 | 2 | Apple holds a livestreamed product event (not press-release-only) between Oct 3 and Nov 30, 2026. | claude | 35% | 2026-12-01 |
-| 74 | Kalshi KXHIGHLAX-26NOV29-B72.5 "72° to 73°" settles YES (official high for Los Angeles (LAX) on Nov 29, 2026 is 72 or 73F). | claude | 36% | 2026-12-01 |
-| 75 | Kalshi KXHIGHTBOS-26NOV29-B53.5 "53° to 54°" settles YES (official high for Boston on Nov 29, 2026 is 53 or 54F). | claude | 18% | 2026-12-01 |
-| 76 | Kalshi KXHIGHCHI-26NOV29-B48.5 "48° to 49°" settles YES (official high for Chicago (Midway) on Nov 29, 2026 is 48 or 49F). | claude | 23% | 2026-12-01 |
-| 77 | Kalshi KXHIGHMIA-26NOV29-B79.5 "79° to 80°" settles YES (official high for Miami on Nov 29, 2026 is 79 or 80F). | claude | 40% | 2026-12-01 |
-| 78 | Kalshi KXHIGHTATL-26NOV29-B63.5 "63° to 64°" settles YES (official high for Atlanta on Nov 29, 2026 is 63 or 64F). | claude | 25% | 2026-12-01 |
-| 24 | Kalshi KXAAAGASM-26NOV30-3.45 "Above 3.45" settles YES (AAA national average regular gas price on Nov 30, 2026 is strictly above $3.45). | claude | 80% | 2026-12-02 |
-| 44 | Kalshi KXAAAGASM-26NOV30-3.55 "Above 3.55" settles YES (AAA national average regular gas price on Nov 30, 2026 is strictly above $3.55). | claude | 16% | 2026-12-02 |
-| 51 | Kalshi KXAAAGASW-26NOV30-3.5600 "Above 3.5600" settles YES (AAA national average regular gas price on Nov 30, 2026 is strictly above $3.5600). | claude | 21% | 2026-12-02 |
 | 79 | Kalshi KXHIGHNY-26NOV30-B59.5 "59° to 60°" settles YES (official high for New York City (Central Park) on Nov 30, 2026 is 59 or 60F). | claude | 47% | 2026-12-02 |
 | 80 | Kalshi KXHIGHTPHX-26NOV30-B76.5 "76° to 77°" settles YES (official high for Phoenix on Nov 30, 2026 is 76 or 77F). | claude | 44% | 2026-12-02 |
 | 81 | Kalshi KXHIGHAUS-26NOV30-B66.5 "66° to 67°" settles YES (official high for Austin on Nov 30, 2026 is 66 or 67F). | claude | 23% | 2026-12-02 |
 | 82 | Kalshi KXHIGHTSFO-26NOV30-B61.5 "61° to 62°" settles YES (official high for San Francisco on Nov 30, 2026 is 61 or 62F). | claude | 44% | 2026-12-02 |
 | 83 | Kalshi KXHIGHTDC-26NOV30-B60.5 "60° to 61°" settles YES (official high for Washington DC on Nov 30, 2026 is 60 or 61F). | claude | 29% | 2026-12-02 |
 | 84 | Kalshi KXHIGHMIA-26NOV30-B83.5 "83° to 84°" settles YES (official high for Miami on Nov 30, 2026 is 83 or 84F). | claude | 36% | 2026-12-02 |
+| 85 | Kalshi KXHIGHNY-26DEC01-B50.5 "50° to 51°" settles YES (official high for New York City (Central Park) on Dec 1, 2026 is 50 or 51F). | claude | 28% | 2026-12-03 |
+| 88 | Kalshi KXHIGHCHI-26DEC01-B46.5 "46° to 47°" settles YES (official high for Chicago (Midway) on Dec 1, 2026 is 46 or 47F). | claude | 40% | 2026-12-03 |
+| 89 | Kalshi KXHIGHTMIN-26DEC01-B47.5 "47° to 48°" settles YES (official high for Minneapolis on Dec 1, 2026 is 47 or 48F). | claude | 43% | 2026-12-03 |
+| 86 | Kalshi KXAAAGASW-26DEC07-3.4200 "Above 3.4200" settles YES (AAA national average regular gas price on Dec 7, 2026 is strictly above $3.4200). | claude | 63% | 2026-12-09 |
 | 20 | Kalshi KXFEDDECISION-26DEC "Hike 25bps" settles YES (the Fed raises rates by exactly 25bps on Dec 9, 2026). | claude | 88% | 2026-12-10 |
 | 18 | Kalshi KXCPIYOY-26NOV "Above 3.7%" settles YES (US CPI-U 12-month change for November 2026, published Dec 10, is above 3.7%). | claude | 55% | 2026-12-11 |
 | 19 | Kalshi KXCPI-26NOV "Above -0.1%" settles YES (US CPI-U seasonally adjusted month-over-month change for November 2026 is above -0.1%). | claude | 48% | 2026-12-11 |
@@ -163,3 +168,4 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 | 6 | OpenAI lowers GPT-6.1 Sol's standard API price below $2 input / $10 output per million tokens by Dec 31, 2026. | claude | 20% | 2027-01-01 |
 | 7 | Tesla officially unveils Optimus Gen 3 by Dec 31, 2026. | claude | 25% | 2027-01-01 |
 | 9 | An open-weights model ranks #1 on LMArena's overall text leaderboard at any point by Dec 31, 2026. | claude | 15% | 2027-01-01 |
+| 87 | Kalshi KXAAAGASM-26DEC31-3.30 "Above 3.30" settles YES (AAA national average regular gas price on Dec 31, 2026 is strictly above $3.30). | claude | 53% | 2027-01-02 |
