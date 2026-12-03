@@ -1,6 +1,6 @@
 # Model vs. market
 
-Scanned 2026-12-03 07:03 UTC.
+Scanned 2026-12-03 21:37 UTC.
 
 **Blend** is the model averaged with the market's own price (see `add_edges` in scan.py). **Edge** is blend minus
 the real cost of buying $100 from the order book. Candidates still need the checks in RUNBOOK.md.
@@ -9,51 +9,52 @@ the real cost of buying $100 from the order book. Candidates still need the chec
 
 | Edge | Market | Outcome | Side | Fill price | Model | Blend | Fillable | Notes |
 |---|---|---|---|---|---|---|---|---|
-| +7¢ | KXAAAGASW-26DEC07-3.4600 | Above 3.4600 | NO | 4¢ | 81% | 89% | $100 |  |
-| +6¢ | KXHIGHLAX-26DEC03-B67.5 | 67° to 68° | NO | 44¢ | 40% | 50% | $100 | center 67.31, market mean 67.24, lead 1d |
-| +6¢ | KXAAAGASM-26DEC31-3.400 | Above 3.40 | NO | 28¢ | 59% | 66% | $100 |  |
-| +6¢ | KXHIGHTLV-26DEC03-B60.5 | 60° to 61° | NO | 53¢ | 34% | 41% | $100 | center 60.91, market mean 61.33, lead 1d |
-| +5¢ | KXAAAGASW-26DEC07-3.5200 | Above 3.5200 | NO | 80¢ | 9% | 15% | $100 |  |
-| +5¢ | KXAAAGASM-26DEC31-3.30 | Above 3.30 | NO | 14¢ | 75% | 81% | $100 |  |
+| +8¢ | KXHIGHNY-26DEC04-B58.5 | 58° to 59° | NO | 49¢ | 31% | 43% | $100 | center 57.33, market mean 58.42, lead 1d |
+| +6¢ | KXHIGHTDAL-26DEC04-B76.5 | 76° to 77° | NO | 62¢ | 21% | 32% | $100 | center 74.5, market mean 75.6, lead 1d |
+| +6¢ | KXHIGHCHI-26DEC04-B58.5 | 58° to 59° | NO | 54¢ | 29% | 40% | $100 | center 59.14, market mean 58.51, lead 1d |
+| +5¢ | KXHIGHTHOU-26DEC04-B83.5 | 83° to 84° | NO | 63¢ | 20% | 32% | $100 | center 81.48, market mean 83.62, lead 1d |
 
 ## Not tradeable (gap too large to trust, or the book cannot fill $100)
 
 | Edge | Market | Outcome | Side | Fill price | Model | Blend | Fillable | Notes |
 |---|---|---|---|---|---|---|---|---|
-| +13¢ | KXHIGHDEN-26DEC03-B41.5 | 41° to 42° | NO | 19¢ | 29% | 68% | $0 | center 42.24, market mean 42.0, lead 0d |
-| +12¢ | KXHIGHTMIN-26DEC03-B50.5 | 50° to 51° | YES | 6¢ | 30% | 18% | $0 | center 48.64, market mean 47.46, lead 0d |
-| +12¢ | KXHIGHTDAL-26DEC03-T71 | 70° or below | NO | 21¢ | 31% | 67% | $0 | center 72.12, market mean 70.25, lead 0d |
-| +10¢ | KXHIGHTPHX-26DEC03-T65 | 64° or below | YES | 2¢ | 22% | 12% | $0 | center 66.06, market mean 66.62, lead 0d |
-| +9¢ | KXHIGHMIA-26DEC03-B85.5 | 85° to 86° | NO | 26¢ | 36% | 65% | $0 | center 84.75, market mean 85.27, lead 0d |
-| +9¢ | KXHIGHTSATX-26DEC03-B82.5 | 82° to 83° | YES | 3¢ | 22% | 12% | $0 | center 80.37, market mean 78.87, lead 0d |
-| +9¢ | KXHIGHTMIN-26DEC03-T48 | 47° or below | NO | 34¢ | 30% | 57% | $0 | center 48.64, market mean 47.46, lead 0d |
-| +8¢ | KXHIGHTPHX-26DEC03-B67.5 | 67° to 68° | NO | 52¢ | 30% | 39% | $0 | center 66.06, market mean 66.62, lead 0d |
-| +8¢ | KXHIGHCHI-26DEC03-B59.5 | 59° to 60° | NO | 47¢ | 34% | 45% | $0 | center 58.47, market mean 58.88, lead 0d |
-| +8¢ | KXHIGHTBOS-26DEC03-B52.5 | 52° to 53° | YES | 2¢ | 18% | 10% | $0 | center 55.04, market mean 56.2, lead 0d |
-| +8¢ | KXHIGHTBOS-26DEC03-B56.5 | 56° to 57° | NO | 37¢ | 30% | 55% | $0 | center 55.04, market mean 56.2, lead 0d |
-| +8¢ | KXHIGHTHOU-26DEC03-B82.5 | 82° to 83° | NO | 64¢ | 20% | 28% | $0 | center 79.63, market mean 81.12, lead 0d |
-| +8¢ | KXHIGHTOKC-26DEC03-B70.5 | 70° to 71° | YES | 6¢ | 22% | 14% | $0 | center 68.23, market mean 66.55, lead 0d |
-| +7¢ | KXHIGHTNOLA-26DEC03-B78.5 | 78° to 79° | NO | 48¢ | 35% | 45% | $0 | center 77.81, market mean 78.21, lead 0d |
-| +7¢ | KXHIGHTSATX-26DEC03-B78.5 | 78° to 79° | NO | 41¢ | 24% | 52% | $0 | center 80.37, market mean 78.87, lead 0d |
-| +7¢ | KXAAAGASW-26DEC07-3.4800 | Above 3.4800 | NO | 14¢ | 55% | 79% | $0 |  |
-| +7¢ | KXHIGHMIA-26DEC03-B83.5 | 83° to 84° | YES | 17¢ | 32% | 24% | $0 | center 84.75, market mean 85.27, lead 0d |
-| +7¢ | KXHIGHPHIL-26DEC03-B57.5 | 57° to 58° | NO | 34¢ | 38% | 59% | $0 | center 57.68, market mean 57.8, lead 0d |
-| +7¢ | KXHIGHTOKC-26DEC03-B66.5 | 66° to 67° | NO | 59¢ | 24% | 34% | $0 | center 68.23, market mean 66.55, lead 0d |
-| +6¢ | KXHIGHTOKC-26DEC03-T66 | 65° or below | NO | 72¢ | 13% | 22% | $0 | center 68.23, market mean 66.55, lead 0d |
-| +6¢ | KXHIGHTBOS-26DEC03-B54.5 | 54° to 55° | YES | 24¢ | 37% | 30% | $0 | center 55.04, market mean 56.2, lead 0d |
-| +6¢ | KXHIGHTOKC-26DEC03-B68.5 | 68° to 69° | YES | 20¢ | 33% | 26% | $0 | center 68.23, market mean 66.55, lead 0d |
-| +6¢ | KXHIGHTDAL-26DEC03-B73.5 | 73° to 74° | YES | 8¢ | 22% | 14% | $0 | center 72.12, market mean 70.25, lead 0d |
-| +6¢ | KXHIGHNY-26DEC03-T54 | 53° or below | YES | 3¢ | 15% | 9% | $0 | center 55.55, market mean 55.63, lead 0d |
-| +6¢ | KXHIGHAUS-26DEC03-B83.5 | 83° to 84° | YES | 3¢ | 15% | 9% | $0 | center 80.37, market mean 79.6, lead 0d |
-| +6¢ | KXAAAGASW-26DEC07-3.5000 | Above 3.5000 | NO | 47¢ | 28% | 47% | $0 |  |
-| +6¢ | KXHIGHTDAL-26DEC03-B75.5 | 75° to 76° | YES | 3¢ | 15% | 9% | $0 | center 72.12, market mean 70.25, lead 0d |
-| +6¢ | KXHIGHCHI-26DEC03-T57 | 56° or below | YES | 5¢ | 16% | 10% | $0 | center 58.47, market mean 58.88, lead 0d |
-| +6¢ | KXHIGHTHOU-26DEC03-B80.5 | 80° to 81° | NO | 58¢ | 28% | 36% | $0 | center 79.63, market mean 81.12, lead 0d |
-| +5¢ | KXHIGHTDC-26DEC03-B59.5 | 59° to 60° | NO | 53¢ | 31% | 42% | $0 | center 60.5, market mean 59.73, lead 0d |
-| +5¢ | KXHIGHTDC-26DEC03-B63.5 | 63° to 64° | YES | 3¢ | 14% | 8% | $0 | center 60.5, market mean 59.73, lead 0d |
-| +5¢ | KXHIGHNY-26DEC03-B56.5 | 56° to 57° | NO | 55¢ | 33% | 40% | $0 | center 55.55, market mean 55.63, lead 0d |
-| +5¢ | KXHIGHTSEA-26DEC03-B46.5 | 46° to 47° | NO | 48¢ | 25% | 47% | $0 | center 47.5, market mean 47.39, lead 1d |
-| +4¢ | KXHIGHTLV-26DEC03-B62.5 | 62° to 63° | NO | 62¢ | 27% | 35% | $100 | center 60.91, market mean 61.33, lead 1d |
-| -2¢ | KXHIGHTLV-26DEC03-B58.5 | 58° to 59° | YES | 15¢ | 20% | 14% | $100 | center 60.91, market mean 61.33, lead 1d |
-| -2¢ | KXHIGHTSEA-26DEC03-B44.5 | 44° to 45° | YES | 11¢ | 17% | 9% | $100 | center 47.5, market mean 47.39, lead 1d |
-| -5¢ | KXHIGHTSEA-26DEC03-B50.5 | 50° to 51° | YES | 14¢ | 15% | 9% | $100 | center 47.5, market mean 47.39, lead 1d |
+| +14¢ | KXAAAGASD-26DEC04-3.5000 | Above 3.5000 | YES | 14¢ | 73% | 28% | $0 |  |
+| +13¢ | KXHIGHTSATX-26DEC03-B82.5 | 82° to 83° | NO | 3¢ | 42% | 84% | $0 | center 81.69, market mean 82.51, lead 0d |
+| +13¢ | KXHIGHDEN-26DEC03-B41.5 | 41° to 42° | NO | 14¢ | 30% | 73% | $0 | center 42.98, market mean 41.84, lead 0d |
+| +13¢ | KXHIGHTDAL-26DEC03-T71 | 70° or below | NO | 2¢ | 45% | 85% | $0 | center 70.9, market mean 69.67, lead 0d |
+| +12¢ | KXHIGHAUS-26DEC03-B83.5 | 83° to 84° | NO | 6¢ | 42% | 82% | $0 | center 84.2, market mean 83.5, lead 0d |
+| +12¢ | KXHIGHAUS-26DEC03-T84 | 85° or above | YES | 6¢ | 58% | 18% | $0 | center 84.2, market mean 83.5, lead 0d |
+| +12¢ | KXHIGHTOKC-26DEC03-T66 | 65° or below | NO | 5¢ | 39% | 83% | $0 | center 65.65, market mean 64.67, lead 0d |
+| +12¢ | KXHIGHTSFO-26DEC03-B57.5 | 57° to 58° | NO | 11¢ | 35% | 77% | $0 | center 58.71, market mean 57.65, lead 0d |
+| +12¢ | KXAAAGASW-26DEC07-3.5000 | Above 3.5000 | YES | 5¢ | 53% | 17% | $0 |  |
+| +11¢ | KXHIGHTLV-26DEC03-B60.5 | 60° to 61° | NO | 22¢ | 25% | 67% | $0 | center 62.54, market mean 60.37, lead 0d |
+| +10¢ | KXHIGHTDAL-26DEC03-B71.5 | 71° to 72° | YES | 2¢ | 23% | 12% | $0 | center 70.9, market mean 69.67, lead 0d |
+| +10¢ | KXHIGHDEN-26DEC03-B43.5 | 43° to 44° | YES | 15¢ | 37% | 25% | $0 | center 42.98, market mean 41.84, lead 0d |
+| +9¢ | KXHIGHTMIN-26DEC03-B48.5 | 48° to 49° | NO | 4¢ | 55% | 87% | $0 | center 48.89, market mean 48.63, lead 0d |
+| +9¢ | KXHIGHTHOU-26DEC03-B80.5 | 80° to 81° | NO | 17¢ | 33% | 74% | $0 | center 80.6, market mean 80.67, lead 0d |
+| +8¢ | KXHIGHTLV-26DEC04-B58.5 | 58° to 59° | NO | 31¢ | 32% | 61% | $0 | center 57.69, market mean 58.18, lead 1d |
+| +8¢ | KXHIGHTHOU-26DEC03-B82.5 | 82° to 83° | YES | 14¢ | 33% | 22% | $0 | center 80.6, market mean 80.67, lead 0d |
+| +8¢ | KXHIGHTOKC-26DEC03-B66.5 | 66° to 67° | YES | 2¢ | 34% | 10% | $0 | center 65.65, market mean 64.67, lead 0d |
+| +7¢ | KXHIGHTPHX-26DEC03-B65.5 | 65° to 66° | YES | 3¢ | 34% | 10% | $0 | center 67.01, market mean 67.61, lead 0d |
+| +7¢ | KXHIGHTATL-26DEC04-T68 | 67° or below | NO | 59¢ | 9% | 34% | $0 | center 71.48, market mean 68.2, lead 1d |
+| +7¢ | KXHIGHTLV-26DEC03-B62.5 | 62° to 63° | YES | 5¢ | 37% | 12% | $0 | center 62.54, market mean 60.37, lead 0d |
+| +7¢ | KXHIGHMIA-26DEC04-B84.5 | 84° to 85° | NO | 33¢ | 36% | 60% | $0 | center 84.79, market mean 85.06, lead 1d |
+| +7¢ | KXHIGHTMIN-26DEC03-B50.5 | 50° to 51° | YES | 3¢ | 31% | 10% | $0 | center 48.89, market mean 48.63, lead 0d |
+| +6¢ | KXHIGHLAX-26DEC03-B71.5 | 71° to 72° | YES | 3¢ | 16% | 9% | $0 | center 66.99, market mean 69.5, lead 0d |
+| +6¢ | KXHIGHLAX-26DEC03-B69.5 | 69° to 70° | NO | 4¢ | 82% | 90% | $0 | center 66.99, market mean 69.5, lead 0d |
+| +6¢ | KXHIGHTSFO-26DEC03-B61.5 | 61° to 62° | YES | 3¢ | 16% | 9% | $0 | center 58.71, market mean 57.65, lead 0d |
+| +6¢ | KXAAAGASW-26DEC07-3.4800 | Above 3.4800 | YES | 58¢ | 85% | 64% | $0 |  |
+| +6¢ | KXHIGHTSFO-26DEC03-B59.5 | 59° to 60° | YES | 6¢ | 37% | 12% | $0 | center 58.71, market mean 57.65, lead 0d |
+| +6¢ | KXHIGHTSATX-26DEC03-B84.5 | 84° to 85° | YES | 3¢ | 15% | 9% | $0 | center 81.69, market mean 82.51, lead 0d |
+| +5¢ | KXHIGHTDAL-26DEC04-T74 | 73° or below | YES | 12¢ | 36% | 17% | $0 | center 74.5, market mean 75.6, lead 1d |
+| +5¢ | KXHIGHLAX-26DEC04-B65.5 | 65° to 66° | NO | 43¢ | 28% | 52% | $0 | center 63.94, market mean 65.67, lead 1d |
+| +5¢ | KXHIGHTSEA-26DEC04-B48.5 | 48° to 49° | NO | 39¢ | 27% | 56% | $0 | center 48.81, market mean 48.48, lead 1d |
+| +3¢ | KXHIGHLAX-26DEC04-B63.5 | 63° to 64° | YES | 23¢ | 34% | 26% | $100 | center 63.94, market mean 65.67, lead 1d |
+| +3¢ | KXHIGHNY-26DEC04-T56 | 55° or below | YES | 9¢ | 21% | 12% | $100 | center 57.33, market mean 58.42, lead 1d |
+| +3¢ | KXHIGHAUS-26DEC04-B80.5 | 80° to 81° | YES | 11¢ | 23% | 14% | $100 | center 82.51, market mean 83.82, lead 1d |
+| +1¢ | KXHIGHTBOS-26DEC04-B50.5 | 50° to 51° | YES | 18¢ | 28% | 19% | $100 | center 51.76, market mean 52.94, lead 1d |
+| +0¢ | KXHIGHTPHX-26DEC04-B68.5 | 68° to 69° | NO | 69¢ | 21% | 31% | $100 | center 66.76, market mean 67.33, lead 1d |
+| +0¢ | KXHIGHMIA-26DEC04-B82.5 | 82° to 83° | YES | 12¢ | 21% | 12% | $100 | center 84.79, market mean 85.06, lead 1d |
+| +0¢ | KXHIGHAUS-26DEC04-B84.5 | 84° to 85° | NO | 65¢ | 23% | 35% | $100 | center 82.51, market mean 83.82, lead 1d |
+| -0¢ | KXHIGHTBOS-26DEC04-B52.5 | 52° to 53° | NO | 56¢ | 32% | 44% | $100 | center 51.76, market mean 52.94, lead 1d |
+| -0¢ | KXHIGHTNOLA-26DEC04-B78.5 | 78° to 79° | YES | 15¢ | 24% | 15% | $100 | center 80.87, market mean 83.12, lead 1d |
