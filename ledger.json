@@ -1886,6 +1886,57 @@
       "baseline_confidence": 30,
       "prev_hash": "8e65230420bcf1b19cff500cc2ba4b99d3472f15e304f09fc00c39c963fb0ede",
       "hash": "5b596d6ec8a0d0344b8339965f6a5115cf079b5fd2663ac052ae45eb95f88990"
+    },
+    {
+      "id": 124,
+      "seq": 112,
+      "created_at": "2026-12-05T21:44:57.952707Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHLAX-26DEC06-B67.5 \"67° to 68°\" settles YES (official high for Los Angeles (LAX) on Dec 6, 2026 is 67 or 68F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHLAX-26DEC06-B67.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHLAX-26DEC06-B67.5 (event KXHIGHLAX-26DEC06): https://kalshi.com/markets/kxhighlax",
+      "confidence": 49,
+      "deadline": "2026-12-08T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "Not traded: the scan log shows a missing input (AAA gas page HTTP 403 on the 20:26, 21:37 and 21:41 UTC scans), and the missing-input rule blocks all trades even though the weather inputs are complete. Logged for calibration. Model 38% (center 68.13: NWS 68, NBM 67.9, HRRR 69.8, ECMWF 65.6, GFS 67.3, ICON 68.4, GEM 68.1; 82 ensemble members, ens sd 0.63, kernel sd 1.83; city bias 0.2), market mid 60.5%, blend 49%. EDGES.md listed NO at 43c as tradeable (edge 8c, raw gap 22.9).",
+      "baseline_rule": "Kalshi ask at entry: YES 61c, NO 43c (scan 2026-12-05T21:41Z, $100 order-book fill for NO, quoted ask for YES). No trade (logged for calibration only).",
+      "baseline_confidence": 59,
+      "prev_hash": "5b596d6ec8a0d0344b8339965f6a5115cf079b5fd2663ac052ae45eb95f88990",
+      "hash": "8e79956032b9de6666b112fe35cfd24ec1defa6e85b7d64519901d5756d92eba"
+    },
+    {
+      "id": 125,
+      "seq": 113,
+      "created_at": "2026-12-05T21:44:57.966367Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHNY-26DEC06-B56.5 \"56° to 57°\" settles YES (official high for New York City (Central Park) on Dec 6, 2026 is 56 or 57F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHNY-26DEC06-B56.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHNY-26DEC06-B56.5 (event KXHIGHNY-26DEC06): https://kalshi.com/markets/kxhighny",
+      "confidence": 19,
+      "deadline": "2026-12-08T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "Not traded: the scan log shows a missing input (AAA gas page HTTP 403), so the missing-input rule blocks all trades. Logged for calibration. Model 30% (center 55.42: NWS 55, NBM 55.9, HRRR 50.8, ECMWF 53.9, GFS 54.7, ICON 54.8, GEM 55.2; 82 ensemble members, ens sd 1.44, kernel sd 1.7; city bias 0.8), market mid 7.5%, blend 19%. EDGES.md listed YES at 14c as tradeable (edge 5c, raw gap 23.0). It would also have failed the hand checks: HRRR at 50.8 is 3.1F below the next-lowest model, and Dec 6 is a falling-temperature day after a 66F high on Dec 5, so the calendar-day high may be set just after midnight.",
+      "baseline_rule": "Kalshi ask at entry: YES 14c, NO 93c (scan 2026-12-05T21:41Z, $100 order-book fill for YES, quoted ask for NO). No trade (logged for calibration only).",
+      "baseline_confidence": 11,
+      "prev_hash": "8e79956032b9de6666b112fe35cfd24ec1defa6e85b7d64519901d5756d92eba",
+      "hash": "50bdb53783d1839f3988e47852e6b582effa15e181d3eb772f47a6217b0c2c48"
+    },
+    {
+      "id": 126,
+      "seq": 114,
+      "created_at": "2026-12-05T21:44:57.967958Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHTATL-26DEC06-B75.5 \"75° to 76°\" settles YES (official high for Atlanta on Dec 6, 2026 is 75 or 76F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHTATL-26DEC06-B75.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHTATL-26DEC06-B75.5 (event KXHIGHTATL-26DEC06): https://kalshi.com/markets/kxhightatl",
+      "confidence": 32,
+      "deadline": "2026-12-08T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "No-edge calibration call, not a trade candidate. Model 25% (center 74.1: NWS 74, NBM 73.7, HRRR 71.1, ECMWF 72.5, GFS 74.1, ICON 71.0, GEM 77.0; 82 ensemble members, ens sd 1.88, kernel sd 1.92; city bias 0.39), market mid 39.5%, blend 32%. Edge under 5c on both sides at the quoted asks (YES 42c, NO 63c). The scan log also shows a missing input (AAA gas page HTTP 403), so no trades were placed today.",
+      "baseline_rule": "Kalshi ask at entry: YES 42c, NO 63c (scan 2026-12-05T21:41Z, quoted asks). No trade (logged for calibration only).",
+      "baseline_confidence": 40,
+      "prev_hash": "50bdb53783d1839f3988e47852e6b582effa15e181d3eb772f47a6217b0c2c48",
+      "hash": "69e6dc32d0c0dbfdfde39058402a826f091c089a90d20ce9101f894f9c27cc6f"
     }
   ],
   "resolutions": [
@@ -2944,6 +2995,66 @@
       "resolved_at": "2026-12-04T21:41:15.526959Z",
       "prev_hash": "11ed0209ac4e9f106d81d5bdfd4a06064f8b39935515b91dc2d647d5c4c1ff06",
       "hash": "04b59c4566226ff27e5442b79d769979a9cc31a44b6ee6798f7d22adcbc18d34"
+    },
+    {
+      "id": 93,
+      "seq": 89,
+      "prediction_id": 111,
+      "prediction_hash": "18bd21dd1587e106415463e5fb5103f07e37b1ddec9432d4b4e893dda97190ba",
+      "outcome": "false",
+      "evidence_url": "https://kalshi.com/markets/kxhighchi",
+      "notes": "Kalshi settled no; reported value 57.00",
+      "resolved_at": "2026-12-05T21:41:40.374640Z",
+      "prev_hash": "04b59c4566226ff27e5442b79d769979a9cc31a44b6ee6798f7d22adcbc18d34",
+      "hash": "78e40f9d2dbe8fbc6c926e7226c3b5ce966b53b25f7dee8d7dd59753f1170b92"
+    },
+    {
+      "id": 94,
+      "seq": 90,
+      "prediction_id": 116,
+      "prediction_hash": "b696b63ae015542bcad2027042bc37c9e535f3ee2f752ba38a11004806ca8db4",
+      "outcome": "false",
+      "evidence_url": "https://kalshi.com/markets/kxhightphx",
+      "notes": "Kalshi settled no; reported value 67.00",
+      "resolved_at": "2026-12-05T21:41:40.388790Z",
+      "prev_hash": "78e40f9d2dbe8fbc6c926e7226c3b5ce966b53b25f7dee8d7dd59753f1170b92",
+      "hash": "9e7bf61c60758c345d7fe8792fead128b3bdd63288dff8da28e35f2b2e22ac5b"
+    },
+    {
+      "id": 95,
+      "seq": 91,
+      "prediction_id": 115,
+      "prediction_hash": "f1bd091dceaeb3e7c8f2bd49ca398113fd0330d9e478b7fa85f7372b10641647",
+      "outcome": "false",
+      "evidence_url": "https://kalshi.com/markets/kxhighmia",
+      "notes": "Kalshi settled no; reported value 85.00",
+      "resolved_at": "2026-12-05T21:41:40.389562Z",
+      "prev_hash": "9e7bf61c60758c345d7fe8792fead128b3bdd63288dff8da28e35f2b2e22ac5b",
+      "hash": "f5a01a753624b0dc1e873e8f852cfe0e8804cddeef94bb0eb47cc637e32e75fc"
+    },
+    {
+      "id": 96,
+      "seq": 92,
+      "prediction_id": 113,
+      "prediction_hash": "fb6974ff33446a29fa34da456b8059b111ab4d8d775d527bdca936f99b75489b",
+      "outcome": "false",
+      "evidence_url": "https://kalshi.com/markets/kxhightdal",
+      "notes": "Kalshi settled no; reported value 75.00",
+      "resolved_at": "2026-12-05T21:41:40.390079Z",
+      "prev_hash": "f5a01a753624b0dc1e873e8f852cfe0e8804cddeef94bb0eb47cc637e32e75fc",
+      "hash": "3ecb2ab4db72b093f7658465ad8c2246b2c59d2d59037e61c8f5cd537129ade1"
+    },
+    {
+      "id": 97,
+      "seq": 93,
+      "prediction_id": 112,
+      "prediction_hash": "4dd59294c4bdb7b043d481e14f016d5a6600ec1f1e9fe123c026b89ba02c786f",
+      "outcome": "true",
+      "evidence_url": "https://kalshi.com/markets/kxhighny",
+      "notes": "Kalshi settled yes; reported value 59.00",
+      "resolved_at": "2026-12-05T21:41:40.390609Z",
+      "prev_hash": "3ecb2ab4db72b093f7658465ad8c2246b2c59d2d59037e61c8f5cd537129ade1",
+      "hash": "e2ecf50511822a8114bbc6652b56b56f79b92e8d07f0b0e0efcaff0237bcdcee"
     }
   ],
   "lessons": [
@@ -3196,6 +3307,19 @@
         118,
         119,
         120
+      ],
+      "supersedes": null
+    },
+    {
+      "id": 27,
+      "created_at": "2026-12-05T21:45:20.458124Z",
+      "topic": "process",
+      "lesson": "On 2026-12-05 the AAA gas price input failed in three scans in a row (20:26, 21:37 and 21:41 UTC): gasprices.aaa.com returned HTTP 403 Forbidden to the GitHub runner, so markets.json gas is null, no gas probabilities were produced and no Dec 5 row was written to data/gas_history.jsonl. The 07:39 UTC scan the same day was clean. One rescan was tried (lessons 7, 19) and failed the same way, so this does not look transient. Under the missing-input rule the session placed no trades, although EDGES.md listed two weather candidates for Dec 6 with complete weather inputs (6 models, 82 ensemble members per city): Los Angeles 67-68 NO at 43c (edge 8c) and New York 56-57 YES at 14c (edge 5c). Both were logged with allow_trade false (seq 112, 113) with one no-edge call (Atlanta 75-76, seq 114). New York would also have failed the hand checks (HRRR 50.8, 3.1F below the next-lowest model, on a falling-temperature day). This is the same situation as lessons 3, 5 and 7 with RBOB: until the AAA fetch works again or the rule is scoped per model, every daily session is blocked from weather trades as well, and the open gas trades (seq 106 on Dec 31, plus calls 86, 87, 108) have no model updates. If AAA keeps refusing the runner, the gas history will also have gaps. The rule and scan.py were left unchanged; this needs the owner's decision. Same day the Dec 4 Chicago 58-59 NO trade (seq 99, 54c) won with a high of 57F, +$81.88 after fees: book 13 wins in 26 settled trades, -$231.72. Houston Dec 4 (seq 102, not traded) was not yet in data/settled.json and stays pending.",
+      "evidence_prediction_ids": [
+        111,
+        124,
+        125,
+        126
       ],
       "supersedes": null
     }
@@ -3657,8 +3781,8 @@
       "fee_cents": 322,
       "cost_cents": 10312,
       "created_at": "2026-12-03T21:42:22.546400Z",
-      "outcome": null,
-      "pnl_cents": null
+      "outcome": "false",
+      "pnl_cents": 8188
     },
     {
       "prediction_id": 117,
@@ -3730,11 +3854,11 @@
     },
     {
       "topic": "market:weather",
-      "resolved": 69,
-      "pct_true": 40.6,
+      "resolved": 74,
+      "pct_true": 39.2,
       "avg_confidence": 32.1,
-      "brier_score": 0.2472,
-      "baseline_brier": 0.238
+      "brier_score": 0.2398,
+      "baseline_brier": 0.2319
     },
     {
       "topic": "market:economy",
@@ -3780,35 +3904,35 @@
   "scorecard_by_author": [
     {
       "made_by": "claude",
-      "resolved": 88,
-      "brier_score": 0.2353,
-      "baseline_brier": 0.2238
+      "resolved": 93,
+      "brier_score": 0.23,
+      "baseline_brier": 0.2197
     }
   ],
   "calibration": [
     {
       "band_start": 10,
-      "n": 8,
-      "stated_pct": 14.1,
-      "actual_pct": 25.0
+      "n": 9,
+      "stated_pct": 14.3,
+      "actual_pct": 22.2
     },
     {
       "band_start": 20,
-      "n": 23,
-      "stated_pct": 24.6,
-      "actual_pct": 39.1
+      "n": 24,
+      "stated_pct": 24.7,
+      "actual_pct": 37.5
     },
     {
       "band_start": 30,
-      "n": 27,
-      "stated_pct": 34.6,
-      "actual_pct": 33.3
+      "n": 28,
+      "stated_pct": 34.5,
+      "actual_pct": 32.1
     },
     {
       "band_start": 40,
-      "n": 18,
-      "stated_pct": 42.7,
-      "actual_pct": 61.1
+      "n": 20,
+      "stated_pct": 42.6,
+      "actual_pct": 60.0
     },
     {
       "band_start": 50,
@@ -3838,13 +3962,13 @@
   "db_verify": [
     {
       "chain": "predictions",
-      "entries": 111,
+      "entries": 114,
       "valid": true,
       "first_bad_seq": null
     },
     {
       "chain": "resolutions",
-      "entries": 88,
+      "entries": 93,
       "valid": true,
       "first_bad_seq": null
     }
