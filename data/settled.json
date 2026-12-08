@@ -1665,6 +1665,244 @@ null
 "strike_type": "greater",
 "ticker": "KXAAAGASD-26DEC07-3.5200"
 },
+"KXAAAGASD-26DEC08-3.4400": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.44,
+"label": "Above 3.4400",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.4400"
+},
+"KXAAAGASD-26DEC08-3.4450": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.445,
+"label": "Above 3.4450",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.4450"
+},
+"KXAAAGASD-26DEC08-3.4500": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.45,
+"label": "Above 3.4500",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.4500"
+},
+"KXAAAGASD-26DEC08-3.4550": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.455,
+"label": "Above 3.4550",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.4550"
+},
+"KXAAAGASD-26DEC08-3.4600": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.46,
+"label": "Above 3.4600",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.4600"
+},
+"KXAAAGASD-26DEC08-3.4650": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.465,
+"label": "Above 3.4650",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.4650"
+},
+"KXAAAGASD-26DEC08-3.4700": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.47,
+"label": "Above 3.4700",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.4700"
+},
+"KXAAAGASD-26DEC08-3.4750": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.475,
+"label": "Above 3.4750",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.4750"
+},
+"KXAAAGASD-26DEC08-3.4800": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.48,
+"label": "Above 3.4800",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.4800"
+},
+"KXAAAGASD-26DEC08-3.4850": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.485,
+"label": "Above 3.4850",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.4850"
+},
+"KXAAAGASD-26DEC08-3.4900": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.49,
+"label": "Above 3.4900",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.4900"
+},
+"KXAAAGASD-26DEC08-3.4950": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.495,
+"label": "Above 3.4950",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.4950"
+},
+"KXAAAGASD-26DEC08-3.5000": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.5,
+"label": "Above 3.5000",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.5000"
+},
+"KXAAAGASD-26DEC08-3.5050": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.505,
+"label": "Above 3.5050",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.5050"
+},
+"KXAAAGASD-26DEC08-3.5100": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.51,
+"label": "Above 3.5100",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.5100"
+},
+"KXAAAGASD-26DEC08-3.5150": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.515,
+"label": "Above 3.5150",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.5150"
+},
+"KXAAAGASD-26DEC08-3.5200": {
+"bracket": [
+4,
+null
+],
+"cap": null,
+"event_ticker": "KXAAAGASD-26DEC08",
+"expiration_value": "3.4596",
+"floor": 3.52,
+"label": "Above 3.5200",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXAAAGASD-26DEC08-3.5200"
+},
 "KXAAAGASD-26NOV16-3.8250": {
 "bracket": [
 4,
@@ -11059,6 +11297,440 @@ null
 "strike_type": "greater",
 "ticker": "KXDIESELD-26DEC07-T5.565"
 },
+"KXDIESELD-26DEC08-T5.395": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.395,
+"label": "Above $5.395",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.395"
+},
+"KXDIESELD-26DEC08-T5.400": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.4,
+"label": "Above $5.400",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.400"
+},
+"KXDIESELD-26DEC08-T5.405": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.405,
+"label": "Above $5.405",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.405"
+},
+"KXDIESELD-26DEC08-T5.410": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.41,
+"label": "Above $5.410",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.410"
+},
+"KXDIESELD-26DEC08-T5.415": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.415,
+"label": "Above $5.415",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.415"
+},
+"KXDIESELD-26DEC08-T5.420": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.42,
+"label": "Above $5.420",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.420"
+},
+"KXDIESELD-26DEC08-T5.425": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.425,
+"label": "Above $5.425",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.425"
+},
+"KXDIESELD-26DEC08-T5.430": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.43,
+"label": "Above $5.430",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.430"
+},
+"KXDIESELD-26DEC08-T5.435": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.435,
+"label": "Above $5.435",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.435"
+},
+"KXDIESELD-26DEC08-T5.440": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.44,
+"label": "Above $5.440",
+"result": "yes",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.440"
+},
+"KXDIESELD-26DEC08-T5.445": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.445,
+"label": "Above $5.445",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.445"
+},
+"KXDIESELD-26DEC08-T5.450": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.45,
+"label": "Above $5.450",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.450"
+},
+"KXDIESELD-26DEC08-T5.455": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.455,
+"label": "Above $5.455",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.455"
+},
+"KXDIESELD-26DEC08-T5.460": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.46,
+"label": "Above $5.460",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.460"
+},
+"KXDIESELD-26DEC08-T5.465": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.465,
+"label": "Above $5.465",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.465"
+},
+"KXDIESELD-26DEC08-T5.470": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.47,
+"label": "Above $5.470",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.470"
+},
+"KXDIESELD-26DEC08-T5.475": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.475,
+"label": "Above $5.475",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.475"
+},
+"KXDIESELD-26DEC08-T5.480": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.48,
+"label": "Above $5.480",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.480"
+},
+"KXDIESELD-26DEC08-T5.485": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.485,
+"label": "Above $5.485",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.485"
+},
+"KXDIESELD-26DEC08-T5.490": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.49,
+"label": "Above $5.490",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.490"
+},
+"KXDIESELD-26DEC08-T5.495": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.495,
+"label": "Above $5.495",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.495"
+},
+"KXDIESELD-26DEC08-T5.500": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.5,
+"label": "Above $5.500",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.500"
+},
+"KXDIESELD-26DEC08-T5.505": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.505,
+"label": "Above $5.505",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.505"
+},
+"KXDIESELD-26DEC08-T5.510": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.51,
+"label": "Above $5.510",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.510"
+},
+"KXDIESELD-26DEC08-T5.515": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.515,
+"label": "Above $5.515",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.515"
+},
+"KXDIESELD-26DEC08-T5.520": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.52,
+"label": "Above $5.520",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.520"
+},
+"KXDIESELD-26DEC08-T5.525": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.525,
+"label": "Above $5.525",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.525"
+},
+"KXDIESELD-26DEC08-T5.530": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.53,
+"label": "Above $5.530",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.530"
+},
+"KXDIESELD-26DEC08-T5.535": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.535,
+"label": "Above $5.535",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.535"
+},
+"KXDIESELD-26DEC08-T5.540": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.54,
+"label": "Above $5.540",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.540"
+},
+"KXDIESELD-26DEC08-T5.545": {
+"bracket": [
+6,
+null
+],
+"cap": null,
+"event_ticker": "KXDIESELD-26DEC08",
+"expiration_value": "5.4413",
+"floor": 5.545,
+"label": "Above $5.545",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXDIESELD-26DEC08-T5.545"
+},
 "KXDIESELD-26NOV17-T5.965": {
 "bracket": [
 6,
@@ -15885,6 +16557,90 @@ null
 "strike_type": "greater",
 "ticker": "KXHIGHAUS-26DEC06-T79"
 },
+"KXHIGHAUS-26DEC07-B58.5": {
+"bracket": [
+58,
+59
+],
+"cap": 59.0,
+"event_ticker": "KXHIGHAUS-26DEC07",
+"expiration_value": "57.00",
+"floor": 58.0,
+"label": "58° to 59°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHAUS-26DEC07-B58.5"
+},
+"KXHIGHAUS-26DEC07-B60.5": {
+"bracket": [
+60,
+61
+],
+"cap": 61.0,
+"event_ticker": "KXHIGHAUS-26DEC07",
+"expiration_value": "57.00",
+"floor": 60.0,
+"label": "60° to 61°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHAUS-26DEC07-B60.5"
+},
+"KXHIGHAUS-26DEC07-B62.5": {
+"bracket": [
+62,
+63
+],
+"cap": 63.0,
+"event_ticker": "KXHIGHAUS-26DEC07",
+"expiration_value": "57.00",
+"floor": 62.0,
+"label": "62° to 63°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHAUS-26DEC07-B62.5"
+},
+"KXHIGHAUS-26DEC07-B64.5": {
+"bracket": [
+64,
+65
+],
+"cap": 65.0,
+"event_ticker": "KXHIGHAUS-26DEC07",
+"expiration_value": "57.00",
+"floor": 64.0,
+"label": "64° to 65°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHAUS-26DEC07-B64.5"
+},
+"KXHIGHAUS-26DEC07-T58": {
+"bracket": [
+null,
+57
+],
+"cap": 58.0,
+"event_ticker": "KXHIGHAUS-26DEC07",
+"expiration_value": "57.00",
+"floor": null,
+"label": "57° or below",
+"result": "yes",
+"strike_type": "less",
+"ticker": "KXHIGHAUS-26DEC07-T58"
+},
+"KXHIGHAUS-26DEC07-T65": {
+"bracket": [
+66,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHAUS-26DEC07",
+"expiration_value": "57.00",
+"floor": 65.0,
+"label": "66° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHAUS-26DEC07-T65"
+},
 "KXHIGHAUS-26NOV09-B64.5": {
 "bracket": [
 64,
@@ -18236,6 +18992,90 @@ null
 "result": "no",
 "strike_type": "greater",
 "ticker": "KXHIGHCHI-26DEC06-T59"
+},
+"KXHIGHCHI-26DEC07-B39.5": {
+"bracket": [
+39,
+40
+],
+"cap": 40.0,
+"event_ticker": "KXHIGHCHI-26DEC07",
+"expiration_value": "41.00",
+"floor": 39.0,
+"label": "39° to 40°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHCHI-26DEC07-B39.5"
+},
+"KXHIGHCHI-26DEC07-B41.5": {
+"bracket": [
+41,
+42
+],
+"cap": 42.0,
+"event_ticker": "KXHIGHCHI-26DEC07",
+"expiration_value": "41.00",
+"floor": 41.0,
+"label": "41° to 42°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHCHI-26DEC07-B41.5"
+},
+"KXHIGHCHI-26DEC07-B43.5": {
+"bracket": [
+43,
+44
+],
+"cap": 44.0,
+"event_ticker": "KXHIGHCHI-26DEC07",
+"expiration_value": "41.00",
+"floor": 43.0,
+"label": "43° to 44°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHCHI-26DEC07-B43.5"
+},
+"KXHIGHCHI-26DEC07-B45.5": {
+"bracket": [
+45,
+46
+],
+"cap": 46.0,
+"event_ticker": "KXHIGHCHI-26DEC07",
+"expiration_value": "41.00",
+"floor": 45.0,
+"label": "45° to 46°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHCHI-26DEC07-B45.5"
+},
+"KXHIGHCHI-26DEC07-T39": {
+"bracket": [
+null,
+38
+],
+"cap": 39.0,
+"event_ticker": "KXHIGHCHI-26DEC07",
+"expiration_value": "41.00",
+"floor": null,
+"label": "38° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHCHI-26DEC07-T39"
+},
+"KXHIGHCHI-26DEC07-T46": {
+"bracket": [
+47,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHCHI-26DEC07",
+"expiration_value": "41.00",
+"floor": 46.0,
+"label": "47° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHCHI-26DEC07-T46"
 },
 "KXHIGHCHI-26NOV09-B55.5": {
 "bracket": [
@@ -20589,6 +21429,90 @@ null
 "strike_type": "greater",
 "ticker": "KXHIGHDEN-26DEC06-T36"
 },
+"KXHIGHDEN-26DEC07-B37.5": {
+"bracket": [
+37,
+38
+],
+"cap": 38.0,
+"event_ticker": "KXHIGHDEN-26DEC07",
+"expiration_value": "43.00",
+"floor": 37.0,
+"label": "37° to 38°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHDEN-26DEC07-B37.5"
+},
+"KXHIGHDEN-26DEC07-B39.5": {
+"bracket": [
+39,
+40
+],
+"cap": 40.0,
+"event_ticker": "KXHIGHDEN-26DEC07",
+"expiration_value": "43.00",
+"floor": 39.0,
+"label": "39° to 40°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHDEN-26DEC07-B39.5"
+},
+"KXHIGHDEN-26DEC07-B41.5": {
+"bracket": [
+41,
+42
+],
+"cap": 42.0,
+"event_ticker": "KXHIGHDEN-26DEC07",
+"expiration_value": "43.00",
+"floor": 41.0,
+"label": "41° to 42°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHDEN-26DEC07-B41.5"
+},
+"KXHIGHDEN-26DEC07-B43.5": {
+"bracket": [
+43,
+44
+],
+"cap": 44.0,
+"event_ticker": "KXHIGHDEN-26DEC07",
+"expiration_value": "43.00",
+"floor": 43.0,
+"label": "43° to 44°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHDEN-26DEC07-B43.5"
+},
+"KXHIGHDEN-26DEC07-T37": {
+"bracket": [
+null,
+36
+],
+"cap": 37.0,
+"event_ticker": "KXHIGHDEN-26DEC07",
+"expiration_value": "43.00",
+"floor": null,
+"label": "36° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHDEN-26DEC07-T37"
+},
+"KXHIGHDEN-26DEC07-T44": {
+"bracket": [
+45,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHDEN-26DEC07",
+"expiration_value": "43.00",
+"floor": 44.0,
+"label": "45° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHDEN-26DEC07-T44"
+},
 "KXHIGHDEN-26NOV09-B66.5": {
 "bracket": [
 66,
@@ -22940,6 +23864,90 @@ null
 "result": "no",
 "strike_type": "greater",
 "ticker": "KXHIGHLAX-26DEC06-T72"
+},
+"KXHIGHLAX-26DEC07-B65.5": {
+"bracket": [
+65,
+66
+],
+"cap": 66.0,
+"event_ticker": "KXHIGHLAX-26DEC07",
+"expiration_value": "70.00",
+"floor": 65.0,
+"label": "65° to 66°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHLAX-26DEC07-B65.5"
+},
+"KXHIGHLAX-26DEC07-B67.5": {
+"bracket": [
+67,
+68
+],
+"cap": 68.0,
+"event_ticker": "KXHIGHLAX-26DEC07",
+"expiration_value": "70.00",
+"floor": 67.0,
+"label": "67° to 68°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHLAX-26DEC07-B67.5"
+},
+"KXHIGHLAX-26DEC07-B69.5": {
+"bracket": [
+69,
+70
+],
+"cap": 70.0,
+"event_ticker": "KXHIGHLAX-26DEC07",
+"expiration_value": "70.00",
+"floor": 69.0,
+"label": "69° to 70°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHLAX-26DEC07-B69.5"
+},
+"KXHIGHLAX-26DEC07-B71.5": {
+"bracket": [
+71,
+72
+],
+"cap": 72.0,
+"event_ticker": "KXHIGHLAX-26DEC07",
+"expiration_value": "70.00",
+"floor": 71.0,
+"label": "71° to 72°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHLAX-26DEC07-B71.5"
+},
+"KXHIGHLAX-26DEC07-T65": {
+"bracket": [
+null,
+64
+],
+"cap": 65.0,
+"event_ticker": "KXHIGHLAX-26DEC07",
+"expiration_value": "70.00",
+"floor": null,
+"label": "64° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHLAX-26DEC07-T65"
+},
+"KXHIGHLAX-26DEC07-T72": {
+"bracket": [
+73,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHLAX-26DEC07",
+"expiration_value": "70.00",
+"floor": 72.0,
+"label": "73° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHLAX-26DEC07-T72"
 },
 "KXHIGHLAX-26NOV09-B80.5": {
 "bracket": [
@@ -25293,6 +26301,90 @@ null
 "strike_type": "greater",
 "ticker": "KXHIGHMIA-26DEC06-T88"
 },
+"KXHIGHMIA-26DEC07-B82.5": {
+"bracket": [
+82,
+83
+],
+"cap": 83.0,
+"event_ticker": "KXHIGHMIA-26DEC07",
+"expiration_value": "86.00",
+"floor": 82.0,
+"label": "82° to 83°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHMIA-26DEC07-B82.5"
+},
+"KXHIGHMIA-26DEC07-B84.5": {
+"bracket": [
+84,
+85
+],
+"cap": 85.0,
+"event_ticker": "KXHIGHMIA-26DEC07",
+"expiration_value": "86.00",
+"floor": 84.0,
+"label": "84° to 85°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHMIA-26DEC07-B84.5"
+},
+"KXHIGHMIA-26DEC07-B86.5": {
+"bracket": [
+86,
+87
+],
+"cap": 87.0,
+"event_ticker": "KXHIGHMIA-26DEC07",
+"expiration_value": "86.00",
+"floor": 86.0,
+"label": "86° to 87°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHMIA-26DEC07-B86.5"
+},
+"KXHIGHMIA-26DEC07-B88.5": {
+"bracket": [
+88,
+89
+],
+"cap": 89.0,
+"event_ticker": "KXHIGHMIA-26DEC07",
+"expiration_value": "86.00",
+"floor": 88.0,
+"label": "88° to 89°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHMIA-26DEC07-B88.5"
+},
+"KXHIGHMIA-26DEC07-T82": {
+"bracket": [
+null,
+81
+],
+"cap": 82.0,
+"event_ticker": "KXHIGHMIA-26DEC07",
+"expiration_value": "86.00",
+"floor": null,
+"label": "81° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHMIA-26DEC07-T82"
+},
+"KXHIGHMIA-26DEC07-T89": {
+"bracket": [
+90,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHMIA-26DEC07",
+"expiration_value": "86.00",
+"floor": 89.0,
+"label": "90° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHMIA-26DEC07-T89"
+},
 "KXHIGHMIA-26NOV09-B81.5": {
 "bracket": [
 81,
@@ -27644,6 +28736,90 @@ null
 "result": "no",
 "strike_type": "greater",
 "ticker": "KXHIGHNY-26DEC06-T61"
+},
+"KXHIGHNY-26DEC07-B66.5": {
+"bracket": [
+66,
+67
+],
+"cap": 67.0,
+"event_ticker": "KXHIGHNY-26DEC07",
+"expiration_value": "67.00",
+"floor": 66.0,
+"label": "66° to 67°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHNY-26DEC07-B66.5"
+},
+"KXHIGHNY-26DEC07-B68.5": {
+"bracket": [
+68,
+69
+],
+"cap": 69.0,
+"event_ticker": "KXHIGHNY-26DEC07",
+"expiration_value": "67.00",
+"floor": 68.0,
+"label": "68° to 69°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHNY-26DEC07-B68.5"
+},
+"KXHIGHNY-26DEC07-B70.5": {
+"bracket": [
+70,
+71
+],
+"cap": 71.0,
+"event_ticker": "KXHIGHNY-26DEC07",
+"expiration_value": "67.00",
+"floor": 70.0,
+"label": "70° to 71°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHNY-26DEC07-B70.5"
+},
+"KXHIGHNY-26DEC07-B72.5": {
+"bracket": [
+72,
+73
+],
+"cap": 73.0,
+"event_ticker": "KXHIGHNY-26DEC07",
+"expiration_value": "67.00",
+"floor": 72.0,
+"label": "72° to 73°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHNY-26DEC07-B72.5"
+},
+"KXHIGHNY-26DEC07-T66": {
+"bracket": [
+null,
+65
+],
+"cap": 66.0,
+"event_ticker": "KXHIGHNY-26DEC07",
+"expiration_value": "67.00",
+"floor": null,
+"label": "65° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHNY-26DEC07-T66"
+},
+"KXHIGHNY-26DEC07-T73": {
+"bracket": [
+74,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHNY-26DEC07",
+"expiration_value": "67.00",
+"floor": 73.0,
+"label": "74° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHNY-26DEC07-T73"
 },
 "KXHIGHNY-26NOV08-B61.5": {
 "bracket": [
@@ -30081,6 +31257,90 @@ null
 "strike_type": "greater",
 "ticker": "KXHIGHPHIL-26DEC06-T63"
 },
+"KXHIGHPHIL-26DEC07-B66.5": {
+"bracket": [
+66,
+67
+],
+"cap": 67.0,
+"event_ticker": "KXHIGHPHIL-26DEC07",
+"expiration_value": "68.00",
+"floor": 66.0,
+"label": "66° to 67°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHPHIL-26DEC07-B66.5"
+},
+"KXHIGHPHIL-26DEC07-B68.5": {
+"bracket": [
+68,
+69
+],
+"cap": 69.0,
+"event_ticker": "KXHIGHPHIL-26DEC07",
+"expiration_value": "68.00",
+"floor": 68.0,
+"label": "68° to 69°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHPHIL-26DEC07-B68.5"
+},
+"KXHIGHPHIL-26DEC07-B70.5": {
+"bracket": [
+70,
+71
+],
+"cap": 71.0,
+"event_ticker": "KXHIGHPHIL-26DEC07",
+"expiration_value": "68.00",
+"floor": 70.0,
+"label": "70° to 71°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHPHIL-26DEC07-B70.5"
+},
+"KXHIGHPHIL-26DEC07-B72.5": {
+"bracket": [
+72,
+73
+],
+"cap": 73.0,
+"event_ticker": "KXHIGHPHIL-26DEC07",
+"expiration_value": "68.00",
+"floor": 72.0,
+"label": "72° to 73°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHPHIL-26DEC07-B72.5"
+},
+"KXHIGHPHIL-26DEC07-T66": {
+"bracket": [
+null,
+65
+],
+"cap": 66.0,
+"event_ticker": "KXHIGHPHIL-26DEC07",
+"expiration_value": "68.00",
+"floor": null,
+"label": "65° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHPHIL-26DEC07-T66"
+},
+"KXHIGHPHIL-26DEC07-T73": {
+"bracket": [
+74,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHPHIL-26DEC07",
+"expiration_value": "68.00",
+"floor": 73.0,
+"label": "74° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHPHIL-26DEC07-T73"
+},
 "KXHIGHPHIL-26NOV09-B59.5": {
 "bracket": [
 59,
@@ -32432,6 +33692,90 @@ null
 "result": "no",
 "strike_type": "greater",
 "ticker": "KXHIGHTATL-26DEC06-T78"
+},
+"KXHIGHTATL-26DEC07-B66.5": {
+"bracket": [
+66,
+67
+],
+"cap": 67.0,
+"event_ticker": "KXHIGHTATL-26DEC07",
+"expiration_value": "68.00",
+"floor": 66.0,
+"label": "66° to 67°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTATL-26DEC07-B66.5"
+},
+"KXHIGHTATL-26DEC07-B68.5": {
+"bracket": [
+68,
+69
+],
+"cap": 69.0,
+"event_ticker": "KXHIGHTATL-26DEC07",
+"expiration_value": "68.00",
+"floor": 68.0,
+"label": "68° to 69°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHTATL-26DEC07-B68.5"
+},
+"KXHIGHTATL-26DEC07-B70.5": {
+"bracket": [
+70,
+71
+],
+"cap": 71.0,
+"event_ticker": "KXHIGHTATL-26DEC07",
+"expiration_value": "68.00",
+"floor": 70.0,
+"label": "70° to 71°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTATL-26DEC07-B70.5"
+},
+"KXHIGHTATL-26DEC07-B72.5": {
+"bracket": [
+72,
+73
+],
+"cap": 73.0,
+"event_ticker": "KXHIGHTATL-26DEC07",
+"expiration_value": "68.00",
+"floor": 72.0,
+"label": "72° to 73°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTATL-26DEC07-B72.5"
+},
+"KXHIGHTATL-26DEC07-T66": {
+"bracket": [
+null,
+65
+],
+"cap": 66.0,
+"event_ticker": "KXHIGHTATL-26DEC07",
+"expiration_value": "68.00",
+"floor": null,
+"label": "65° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHTATL-26DEC07-T66"
+},
+"KXHIGHTATL-26DEC07-T73": {
+"bracket": [
+74,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHTATL-26DEC07",
+"expiration_value": "68.00",
+"floor": 73.0,
+"label": "74° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHTATL-26DEC07-T73"
 },
 "KXHIGHTATL-26NOV09-B67.5": {
 "bracket": [
@@ -34785,6 +36129,90 @@ null
 "strike_type": "greater",
 "ticker": "KXHIGHTBOS-26DEC06-T48"
 },
+"KXHIGHTBOS-26DEC07-B63.5": {
+"bracket": [
+63,
+64
+],
+"cap": 64.0,
+"event_ticker": "KXHIGHTBOS-26DEC07",
+"expiration_value": "70.00",
+"floor": 63.0,
+"label": "63° to 64°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTBOS-26DEC07-B63.5"
+},
+"KXHIGHTBOS-26DEC07-B65.5": {
+"bracket": [
+65,
+66
+],
+"cap": 66.0,
+"event_ticker": "KXHIGHTBOS-26DEC07",
+"expiration_value": "70.00",
+"floor": 65.0,
+"label": "65° to 66°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTBOS-26DEC07-B65.5"
+},
+"KXHIGHTBOS-26DEC07-B67.5": {
+"bracket": [
+67,
+68
+],
+"cap": 68.0,
+"event_ticker": "KXHIGHTBOS-26DEC07",
+"expiration_value": "70.00",
+"floor": 67.0,
+"label": "67° to 68°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTBOS-26DEC07-B67.5"
+},
+"KXHIGHTBOS-26DEC07-B69.5": {
+"bracket": [
+69,
+70
+],
+"cap": 70.0,
+"event_ticker": "KXHIGHTBOS-26DEC07",
+"expiration_value": "70.00",
+"floor": 69.0,
+"label": "69° to 70°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHTBOS-26DEC07-B69.5"
+},
+"KXHIGHTBOS-26DEC07-T63": {
+"bracket": [
+null,
+62
+],
+"cap": 63.0,
+"event_ticker": "KXHIGHTBOS-26DEC07",
+"expiration_value": "70.00",
+"floor": null,
+"label": "62° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHTBOS-26DEC07-T63"
+},
+"KXHIGHTBOS-26DEC07-T70": {
+"bracket": [
+71,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHTBOS-26DEC07",
+"expiration_value": "70.00",
+"floor": 70.0,
+"label": "71° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHTBOS-26DEC07-T70"
+},
 "KXHIGHTBOS-26NOV09-B55.5": {
 "bracket": [
 55,
@@ -37136,6 +38564,90 @@ null
 "result": "yes",
 "strike_type": "greater",
 "ticker": "KXHIGHTDAL-26DEC06-T72"
+},
+"KXHIGHTDAL-26DEC07-B50.5": {
+"bracket": [
+50,
+51
+],
+"cap": 51.0,
+"event_ticker": "KXHIGHTDAL-26DEC07",
+"expiration_value": "55.00",
+"floor": 50.0,
+"label": "50° to 51°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTDAL-26DEC07-B50.5"
+},
+"KXHIGHTDAL-26DEC07-B52.5": {
+"bracket": [
+52,
+53
+],
+"cap": 53.0,
+"event_ticker": "KXHIGHTDAL-26DEC07",
+"expiration_value": "55.00",
+"floor": 52.0,
+"label": "52° to 53°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTDAL-26DEC07-B52.5"
+},
+"KXHIGHTDAL-26DEC07-B54.5": {
+"bracket": [
+54,
+55
+],
+"cap": 55.0,
+"event_ticker": "KXHIGHTDAL-26DEC07",
+"expiration_value": "55.00",
+"floor": 54.0,
+"label": "54° to 55°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHTDAL-26DEC07-B54.5"
+},
+"KXHIGHTDAL-26DEC07-B56.5": {
+"bracket": [
+56,
+57
+],
+"cap": 57.0,
+"event_ticker": "KXHIGHTDAL-26DEC07",
+"expiration_value": "55.00",
+"floor": 56.0,
+"label": "56° to 57°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTDAL-26DEC07-B56.5"
+},
+"KXHIGHTDAL-26DEC07-T50": {
+"bracket": [
+null,
+49
+],
+"cap": 50.0,
+"event_ticker": "KXHIGHTDAL-26DEC07",
+"expiration_value": "55.00",
+"floor": null,
+"label": "49° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHTDAL-26DEC07-T50"
+},
+"KXHIGHTDAL-26DEC07-T57": {
+"bracket": [
+58,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHTDAL-26DEC07",
+"expiration_value": "55.00",
+"floor": 57.0,
+"label": "58° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHTDAL-26DEC07-T57"
 },
 "KXHIGHTDAL-26NOV09-B71.5": {
 "bracket": [
@@ -39489,6 +41001,90 @@ null
 "strike_type": "greater",
 "ticker": "KXHIGHTDC-26DEC06-T64"
 },
+"KXHIGHTDC-26DEC07-B66.5": {
+"bracket": [
+66,
+67
+],
+"cap": 67.0,
+"event_ticker": "KXHIGHTDC-26DEC07",
+"expiration_value": "68.00",
+"floor": 66.0,
+"label": "66° to 67°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTDC-26DEC07-B66.5"
+},
+"KXHIGHTDC-26DEC07-B68.5": {
+"bracket": [
+68,
+69
+],
+"cap": 69.0,
+"event_ticker": "KXHIGHTDC-26DEC07",
+"expiration_value": "68.00",
+"floor": 68.0,
+"label": "68° to 69°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHTDC-26DEC07-B68.5"
+},
+"KXHIGHTDC-26DEC07-B70.5": {
+"bracket": [
+70,
+71
+],
+"cap": 71.0,
+"event_ticker": "KXHIGHTDC-26DEC07",
+"expiration_value": "68.00",
+"floor": 70.0,
+"label": "70° to 71°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTDC-26DEC07-B70.5"
+},
+"KXHIGHTDC-26DEC07-B72.5": {
+"bracket": [
+72,
+73
+],
+"cap": 73.0,
+"event_ticker": "KXHIGHTDC-26DEC07",
+"expiration_value": "68.00",
+"floor": 72.0,
+"label": "72° to 73°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTDC-26DEC07-B72.5"
+},
+"KXHIGHTDC-26DEC07-T66": {
+"bracket": [
+null,
+65
+],
+"cap": 66.0,
+"event_ticker": "KXHIGHTDC-26DEC07",
+"expiration_value": "68.00",
+"floor": null,
+"label": "65° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHTDC-26DEC07-T66"
+},
+"KXHIGHTDC-26DEC07-T73": {
+"bracket": [
+74,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHTDC-26DEC07",
+"expiration_value": "68.00",
+"floor": 73.0,
+"label": "74° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHTDC-26DEC07-T73"
+},
 "KXHIGHTDC-26NOV09-B61.5": {
 "bracket": [
 61,
@@ -41756,6 +43352,90 @@ null
 "result": "no",
 "strike_type": "greater",
 "ticker": "KXHIGHTHOU-26DEC06-T83"
+},
+"KXHIGHTHOU-26DEC07-B60.5": {
+"bracket": [
+60,
+61
+],
+"cap": 61.0,
+"event_ticker": "KXHIGHTHOU-26DEC07",
+"expiration_value": "61.00",
+"floor": 60.0,
+"label": "60° to 61°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHTHOU-26DEC07-B60.5"
+},
+"KXHIGHTHOU-26DEC07-B62.5": {
+"bracket": [
+62,
+63
+],
+"cap": 63.0,
+"event_ticker": "KXHIGHTHOU-26DEC07",
+"expiration_value": "61.00",
+"floor": 62.0,
+"label": "62° to 63°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTHOU-26DEC07-B62.5"
+},
+"KXHIGHTHOU-26DEC07-B64.5": {
+"bracket": [
+64,
+65
+],
+"cap": 65.0,
+"event_ticker": "KXHIGHTHOU-26DEC07",
+"expiration_value": "61.00",
+"floor": 64.0,
+"label": "64° to 65°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTHOU-26DEC07-B64.5"
+},
+"KXHIGHTHOU-26DEC07-B66.5": {
+"bracket": [
+66,
+67
+],
+"cap": 67.0,
+"event_ticker": "KXHIGHTHOU-26DEC07",
+"expiration_value": "61.00",
+"floor": 66.0,
+"label": "66° to 67°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTHOU-26DEC07-B66.5"
+},
+"KXHIGHTHOU-26DEC07-T60": {
+"bracket": [
+null,
+59
+],
+"cap": 60.0,
+"event_ticker": "KXHIGHTHOU-26DEC07",
+"expiration_value": "61.00",
+"floor": null,
+"label": "59° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHTHOU-26DEC07-T60"
+},
+"KXHIGHTHOU-26DEC07-T67": {
+"bracket": [
+68,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHTHOU-26DEC07",
+"expiration_value": "61.00",
+"floor": 67.0,
+"label": "68° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHTHOU-26DEC07-T67"
 },
 "KXHIGHTHOU-26NOV09-B66.5": {
 "bracket": [
@@ -44109,6 +45789,90 @@ null
 "strike_type": "greater",
 "ticker": "KXHIGHTLV-26DEC06-T61"
 },
+"KXHIGHTLV-26DEC07-B57.5": {
+"bracket": [
+57,
+58
+],
+"cap": 58.0,
+"event_ticker": "KXHIGHTLV-26DEC07",
+"expiration_value": "57.00",
+"floor": 57.0,
+"label": "57° to 58°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHTLV-26DEC07-B57.5"
+},
+"KXHIGHTLV-26DEC07-B59.5": {
+"bracket": [
+59,
+60
+],
+"cap": 60.0,
+"event_ticker": "KXHIGHTLV-26DEC07",
+"expiration_value": "57.00",
+"floor": 59.0,
+"label": "59° to 60°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTLV-26DEC07-B59.5"
+},
+"KXHIGHTLV-26DEC07-B61.5": {
+"bracket": [
+61,
+62
+],
+"cap": 62.0,
+"event_ticker": "KXHIGHTLV-26DEC07",
+"expiration_value": "57.00",
+"floor": 61.0,
+"label": "61° to 62°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTLV-26DEC07-B61.5"
+},
+"KXHIGHTLV-26DEC07-B63.5": {
+"bracket": [
+63,
+64
+],
+"cap": 64.0,
+"event_ticker": "KXHIGHTLV-26DEC07",
+"expiration_value": "57.00",
+"floor": 63.0,
+"label": "63° to 64°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTLV-26DEC07-B63.5"
+},
+"KXHIGHTLV-26DEC07-T57": {
+"bracket": [
+null,
+56
+],
+"cap": 57.0,
+"event_ticker": "KXHIGHTLV-26DEC07",
+"expiration_value": "57.00",
+"floor": null,
+"label": "56° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHTLV-26DEC07-T57"
+},
+"KXHIGHTLV-26DEC07-T64": {
+"bracket": [
+65,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHTLV-26DEC07",
+"expiration_value": "57.00",
+"floor": 64.0,
+"label": "65° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHTLV-26DEC07-T64"
+},
 "KXHIGHTLV-26NOV09-B72.5": {
 "bracket": [
 72,
@@ -46460,6 +48224,90 @@ null
 "result": "no",
 "strike_type": "greater",
 "ticker": "KXHIGHTMIN-26DEC06-T47"
+},
+"KXHIGHTMIN-26DEC07-B41.5": {
+"bracket": [
+41,
+42
+],
+"cap": 42.0,
+"event_ticker": "KXHIGHTMIN-26DEC07",
+"expiration_value": "45.00",
+"floor": 41.0,
+"label": "41° to 42°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTMIN-26DEC07-B41.5"
+},
+"KXHIGHTMIN-26DEC07-B43.5": {
+"bracket": [
+43,
+44
+],
+"cap": 44.0,
+"event_ticker": "KXHIGHTMIN-26DEC07",
+"expiration_value": "45.00",
+"floor": 43.0,
+"label": "43° to 44°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTMIN-26DEC07-B43.5"
+},
+"KXHIGHTMIN-26DEC07-B45.5": {
+"bracket": [
+45,
+46
+],
+"cap": 46.0,
+"event_ticker": "KXHIGHTMIN-26DEC07",
+"expiration_value": "45.00",
+"floor": 45.0,
+"label": "45° to 46°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHTMIN-26DEC07-B45.5"
+},
+"KXHIGHTMIN-26DEC07-B47.5": {
+"bracket": [
+47,
+48
+],
+"cap": 48.0,
+"event_ticker": "KXHIGHTMIN-26DEC07",
+"expiration_value": "45.00",
+"floor": 47.0,
+"label": "47° to 48°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTMIN-26DEC07-B47.5"
+},
+"KXHIGHTMIN-26DEC07-T41": {
+"bracket": [
+null,
+40
+],
+"cap": 41.0,
+"event_ticker": "KXHIGHTMIN-26DEC07",
+"expiration_value": "45.00",
+"floor": null,
+"label": "40° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHTMIN-26DEC07-T41"
+},
+"KXHIGHTMIN-26DEC07-T48": {
+"bracket": [
+49,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHTMIN-26DEC07",
+"expiration_value": "45.00",
+"floor": 48.0,
+"label": "49° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHTMIN-26DEC07-T48"
 },
 "KXHIGHTMIN-26NOV09-B55.5": {
 "bracket": [
@@ -48813,6 +50661,90 @@ null
 "strike_type": "greater",
 "ticker": "KXHIGHTNOLA-26DEC06-T84"
 },
+"KXHIGHTNOLA-26DEC07-B65.5": {
+"bracket": [
+65,
+66
+],
+"cap": 66.0,
+"event_ticker": "KXHIGHTNOLA-26DEC07",
+"expiration_value": "68.00",
+"floor": 65.0,
+"label": "65° to 66°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTNOLA-26DEC07-B65.5"
+},
+"KXHIGHTNOLA-26DEC07-B67.5": {
+"bracket": [
+67,
+68
+],
+"cap": 68.0,
+"event_ticker": "KXHIGHTNOLA-26DEC07",
+"expiration_value": "68.00",
+"floor": 67.0,
+"label": "67° to 68°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHTNOLA-26DEC07-B67.5"
+},
+"KXHIGHTNOLA-26DEC07-B69.5": {
+"bracket": [
+69,
+70
+],
+"cap": 70.0,
+"event_ticker": "KXHIGHTNOLA-26DEC07",
+"expiration_value": "68.00",
+"floor": 69.0,
+"label": "69° to 70°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTNOLA-26DEC07-B69.5"
+},
+"KXHIGHTNOLA-26DEC07-B71.5": {
+"bracket": [
+71,
+72
+],
+"cap": 72.0,
+"event_ticker": "KXHIGHTNOLA-26DEC07",
+"expiration_value": "68.00",
+"floor": 71.0,
+"label": "71° to 72°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTNOLA-26DEC07-B71.5"
+},
+"KXHIGHTNOLA-26DEC07-T65": {
+"bracket": [
+null,
+64
+],
+"cap": 65.0,
+"event_ticker": "KXHIGHTNOLA-26DEC07",
+"expiration_value": "68.00",
+"floor": null,
+"label": "64° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHTNOLA-26DEC07-T65"
+},
+"KXHIGHTNOLA-26DEC07-T72": {
+"bracket": [
+73,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHTNOLA-26DEC07",
+"expiration_value": "68.00",
+"floor": 72.0,
+"label": "73° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHTNOLA-26DEC07-T72"
+},
 "KXHIGHTNOLA-26NOV09-B70.5": {
 "bracket": [
 70,
@@ -51164,6 +53096,90 @@ null
 "result": "no",
 "strike_type": "greater",
 "ticker": "KXHIGHTOKC-26DEC06-T63"
+},
+"KXHIGHTOKC-26DEC07-B44.5": {
+"bracket": [
+44,
+45
+],
+"cap": 45.0,
+"event_ticker": "KXHIGHTOKC-26DEC07",
+"expiration_value": "49.00",
+"floor": 44.0,
+"label": "44° to 45°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTOKC-26DEC07-B44.5"
+},
+"KXHIGHTOKC-26DEC07-B46.5": {
+"bracket": [
+46,
+47
+],
+"cap": 47.0,
+"event_ticker": "KXHIGHTOKC-26DEC07",
+"expiration_value": "49.00",
+"floor": 46.0,
+"label": "46° to 47°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTOKC-26DEC07-B46.5"
+},
+"KXHIGHTOKC-26DEC07-B48.5": {
+"bracket": [
+48,
+49
+],
+"cap": 49.0,
+"event_ticker": "KXHIGHTOKC-26DEC07",
+"expiration_value": "49.00",
+"floor": 48.0,
+"label": "48° to 49°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHTOKC-26DEC07-B48.5"
+},
+"KXHIGHTOKC-26DEC07-B50.5": {
+"bracket": [
+50,
+51
+],
+"cap": 51.0,
+"event_ticker": "KXHIGHTOKC-26DEC07",
+"expiration_value": "49.00",
+"floor": 50.0,
+"label": "50° to 51°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTOKC-26DEC07-B50.5"
+},
+"KXHIGHTOKC-26DEC07-T44": {
+"bracket": [
+null,
+43
+],
+"cap": 44.0,
+"event_ticker": "KXHIGHTOKC-26DEC07",
+"expiration_value": "49.00",
+"floor": null,
+"label": "43° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHTOKC-26DEC07-T44"
+},
+"KXHIGHTOKC-26DEC07-T51": {
+"bracket": [
+52,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHTOKC-26DEC07",
+"expiration_value": "49.00",
+"floor": 51.0,
+"label": "52° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHTOKC-26DEC07-T51"
 },
 "KXHIGHTOKC-26NOV09-B69.5": {
 "bracket": [
@@ -53517,6 +55533,90 @@ null
 "strike_type": "greater",
 "ticker": "KXHIGHTPHX-26DEC06-T68"
 },
+"KXHIGHTPHX-26DEC07-B65.5": {
+"bracket": [
+65,
+66
+],
+"cap": 66.0,
+"event_ticker": "KXHIGHTPHX-26DEC07",
+"expiration_value": "70.00",
+"floor": 65.0,
+"label": "65° to 66°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTPHX-26DEC07-B65.5"
+},
+"KXHIGHTPHX-26DEC07-B67.5": {
+"bracket": [
+67,
+68
+],
+"cap": 68.0,
+"event_ticker": "KXHIGHTPHX-26DEC07",
+"expiration_value": "70.00",
+"floor": 67.0,
+"label": "67° to 68°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTPHX-26DEC07-B67.5"
+},
+"KXHIGHTPHX-26DEC07-B69.5": {
+"bracket": [
+69,
+70
+],
+"cap": 70.0,
+"event_ticker": "KXHIGHTPHX-26DEC07",
+"expiration_value": "70.00",
+"floor": 69.0,
+"label": "69° to 70°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHTPHX-26DEC07-B69.5"
+},
+"KXHIGHTPHX-26DEC07-B71.5": {
+"bracket": [
+71,
+72
+],
+"cap": 72.0,
+"event_ticker": "KXHIGHTPHX-26DEC07",
+"expiration_value": "70.00",
+"floor": 71.0,
+"label": "71° to 72°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTPHX-26DEC07-B71.5"
+},
+"KXHIGHTPHX-26DEC07-T65": {
+"bracket": [
+null,
+64
+],
+"cap": 65.0,
+"event_ticker": "KXHIGHTPHX-26DEC07",
+"expiration_value": "70.00",
+"floor": null,
+"label": "64° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHTPHX-26DEC07-T65"
+},
+"KXHIGHTPHX-26DEC07-T72": {
+"bracket": [
+73,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHTPHX-26DEC07",
+"expiration_value": "70.00",
+"floor": 72.0,
+"label": "73° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHTPHX-26DEC07-T72"
+},
 "KXHIGHTPHX-26NOV09-B81.5": {
 "bracket": [
 81,
@@ -55868,6 +57968,90 @@ null
 "result": "no",
 "strike_type": "greater",
 "ticker": "KXHIGHTSATX-26DEC06-T80"
+},
+"KXHIGHTSATX-26DEC07-B60.5": {
+"bracket": [
+60,
+61
+],
+"cap": 61.0,
+"event_ticker": "KXHIGHTSATX-26DEC07",
+"expiration_value": "62.00",
+"floor": 60.0,
+"label": "60° to 61°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTSATX-26DEC07-B60.5"
+},
+"KXHIGHTSATX-26DEC07-B62.5": {
+"bracket": [
+62,
+63
+],
+"cap": 63.0,
+"event_ticker": "KXHIGHTSATX-26DEC07",
+"expiration_value": "62.00",
+"floor": 62.0,
+"label": "62° to 63°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHTSATX-26DEC07-B62.5"
+},
+"KXHIGHTSATX-26DEC07-B64.5": {
+"bracket": [
+64,
+65
+],
+"cap": 65.0,
+"event_ticker": "KXHIGHTSATX-26DEC07",
+"expiration_value": "62.00",
+"floor": 64.0,
+"label": "64° to 65°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTSATX-26DEC07-B64.5"
+},
+"KXHIGHTSATX-26DEC07-B66.5": {
+"bracket": [
+66,
+67
+],
+"cap": 67.0,
+"event_ticker": "KXHIGHTSATX-26DEC07",
+"expiration_value": "62.00",
+"floor": 66.0,
+"label": "66° to 67°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTSATX-26DEC07-B66.5"
+},
+"KXHIGHTSATX-26DEC07-T60": {
+"bracket": [
+null,
+59
+],
+"cap": 60.0,
+"event_ticker": "KXHIGHTSATX-26DEC07",
+"expiration_value": "62.00",
+"floor": null,
+"label": "59° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHTSATX-26DEC07-T60"
+},
+"KXHIGHTSATX-26DEC07-T67": {
+"bracket": [
+68,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHTSATX-26DEC07",
+"expiration_value": "62.00",
+"floor": 67.0,
+"label": "68° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHTSATX-26DEC07-T67"
 },
 "KXHIGHTSATX-26NOV09-B63.5": {
 "bracket": [
@@ -58221,6 +60405,90 @@ null
 "strike_type": "greater",
 "ticker": "KXHIGHTSEA-26DEC06-T53"
 },
+"KXHIGHTSEA-26DEC07-B48.5": {
+"bracket": [
+48,
+49
+],
+"cap": 49.0,
+"event_ticker": "KXHIGHTSEA-26DEC07",
+"expiration_value": "51.00",
+"floor": 48.0,
+"label": "48° to 49°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTSEA-26DEC07-B48.5"
+},
+"KXHIGHTSEA-26DEC07-B50.5": {
+"bracket": [
+50,
+51
+],
+"cap": 51.0,
+"event_ticker": "KXHIGHTSEA-26DEC07",
+"expiration_value": "51.00",
+"floor": 50.0,
+"label": "50° to 51°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHTSEA-26DEC07-B50.5"
+},
+"KXHIGHTSEA-26DEC07-B52.5": {
+"bracket": [
+52,
+53
+],
+"cap": 53.0,
+"event_ticker": "KXHIGHTSEA-26DEC07",
+"expiration_value": "51.00",
+"floor": 52.0,
+"label": "52° to 53°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTSEA-26DEC07-B52.5"
+},
+"KXHIGHTSEA-26DEC07-B54.5": {
+"bracket": [
+54,
+55
+],
+"cap": 55.0,
+"event_ticker": "KXHIGHTSEA-26DEC07",
+"expiration_value": "51.00",
+"floor": 54.0,
+"label": "54° to 55°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTSEA-26DEC07-B54.5"
+},
+"KXHIGHTSEA-26DEC07-T48": {
+"bracket": [
+null,
+47
+],
+"cap": 48.0,
+"event_ticker": "KXHIGHTSEA-26DEC07",
+"expiration_value": "51.00",
+"floor": null,
+"label": "47° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHTSEA-26DEC07-T48"
+},
+"KXHIGHTSEA-26DEC07-T55": {
+"bracket": [
+56,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHTSEA-26DEC07",
+"expiration_value": "51.00",
+"floor": 55.0,
+"label": "56° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHTSEA-26DEC07-T55"
+},
 "KXHIGHTSEA-26NOV09-B52.5": {
 "bracket": [
 52,
@@ -60572,6 +62840,90 @@ null
 "result": "no",
 "strike_type": "greater",
 "ticker": "KXHIGHTSFO-26DEC06-T61"
+},
+"KXHIGHTSFO-26DEC07-B56.5": {
+"bracket": [
+56,
+57
+],
+"cap": 57.0,
+"event_ticker": "KXHIGHTSFO-26DEC07",
+"expiration_value": "60.00",
+"floor": 56.0,
+"label": "56° to 57°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTSFO-26DEC07-B56.5"
+},
+"KXHIGHTSFO-26DEC07-B58.5": {
+"bracket": [
+58,
+59
+],
+"cap": 59.0,
+"event_ticker": "KXHIGHTSFO-26DEC07",
+"expiration_value": "60.00",
+"floor": 58.0,
+"label": "58° to 59°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTSFO-26DEC07-B58.5"
+},
+"KXHIGHTSFO-26DEC07-B60.5": {
+"bracket": [
+60,
+61
+],
+"cap": 61.0,
+"event_ticker": "KXHIGHTSFO-26DEC07",
+"expiration_value": "60.00",
+"floor": 60.0,
+"label": "60° to 61°",
+"result": "yes",
+"strike_type": "between",
+"ticker": "KXHIGHTSFO-26DEC07-B60.5"
+},
+"KXHIGHTSFO-26DEC07-B62.5": {
+"bracket": [
+62,
+63
+],
+"cap": 63.0,
+"event_ticker": "KXHIGHTSFO-26DEC07",
+"expiration_value": "60.00",
+"floor": 62.0,
+"label": "62° to 63°",
+"result": "no",
+"strike_type": "between",
+"ticker": "KXHIGHTSFO-26DEC07-B62.5"
+},
+"KXHIGHTSFO-26DEC07-T56": {
+"bracket": [
+null,
+55
+],
+"cap": 56.0,
+"event_ticker": "KXHIGHTSFO-26DEC07",
+"expiration_value": "60.00",
+"floor": null,
+"label": "55° or below",
+"result": "no",
+"strike_type": "less",
+"ticker": "KXHIGHTSFO-26DEC07-T56"
+},
+"KXHIGHTSFO-26DEC07-T63": {
+"bracket": [
+64,
+null
+],
+"cap": null,
+"event_ticker": "KXHIGHTSFO-26DEC07",
+"expiration_value": "60.00",
+"floor": 63.0,
+"label": "64° or above",
+"result": "no",
+"strike_type": "greater",
+"ticker": "KXHIGHTSFO-26DEC07-T63"
 },
 "KXHIGHTSFO-26NOV09-B68.5": {
 "bracket": [
