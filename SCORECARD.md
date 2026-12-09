@@ -2,11 +2,11 @@
 
 Generated automatically from the ledger. Every miss is included.
 
-- Predictions made: **126**
-- Resolved (scored): **103**  ·  Void: **0**  ·  Pending: **23**
-- Leaned the right way: **66/102** (excluding exact 50% calls)
-- Brier score: **0.2195** (0 = perfect, 0.25 = coin flip, lower is better)
-- Dumb-baseline Brier: **0.2085** — NOT beating the naive rule
+- Predictions made: **133**
+- Resolved (scored): **108**  ·  Void: **0**  ·  Pending: **25**
+- Leaned the right way: **67/107** (excluding exact 50% calls)
+- Brier score: **0.2250** (0 = perfect, 0.25 = coin flip, lower is better)
+- Dumb-baseline Brier: **0.2123** — NOT beating the naive rule
 
 ## Calibration
 
@@ -15,9 +15,9 @@ When I say X%, does it happen X% of the time?
 | Confidence band | Predictions | Stated | Actually true |
 |---|---|---|---|
 | 10–19% | 10 | 14.8% | 20.0% |
-| 20–29% | 26 | 24.9% | 34.6% |
-| 30–39% | 31 | 34.2% | 29.0% |
-| 40–49% | 22 | 43.0% | 63.6% |
+| 20–29% | 28 | 24.9% | 35.7% |
+| 30–39% | 33 | 34.3% | 33.3% |
+| 40–49% | 23 | 43.0% | 65.2% |
 | 50–59% | 4 | 53.8% | 100.0% |
 | 60–69% | 3 | 61.7% | 66.7% |
 | 70–79% | 1 | 70.0% | 100.0% |
@@ -31,7 +31,7 @@ When I say X%, does it happen X% of the time?
 | openai | 1 | 0.81 | 0.7225 |
 | market:gas | 8 | 0.1519 | 0.1095 |
 | anthropic | 1 | 0.09 | 0.09 |
-| market:weather | 82 | 0.2294 | 0.2212 |
+| market:weather | 87 | 0.2356 | 0.2251 |
 | market:economy | 1 | 0.3025 | 0.2916 |
 | apple | 3 | 0.1317 | 0.0775 |
 | google | 1 | 0.2025 | 0.36 |
@@ -81,6 +81,11 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 
 | # | Claim | By | Confidence | Outcome |
 |---|---|---|---|---|
+| 117 | Kalshi KXHIGHTPHX-26DEC07-B69.5 "69° to 70°" settles YES (official high for Phoenix on Dec 7, 2026 is 69 or 70F). | claude | 45% | ❌ true |
+| 115 | Kalshi KXHIGHMIA-26DEC07-B86.5 "86° to 87°" settles YES (official high for Miami on Dec 7, 2026 is 86 or 87F). | claude | 39% | ❌ true |
+| 116 | Kalshi KXHIGHTDAL-26DEC07-B52.5 "52° to 53°" settles YES (official high for Dallas (DFW) on Dec 7, 2026 is 52 or 53F). | claude | 21% | ✅ false |
+| 118 | Kalshi KXHIGHTNOLA-26DEC07-B67.5 "67° to 68°" settles YES (official high for New Orleans on Dec 7, 2026 is 67 or 68F). | claude | 33% | ❌ true |
+| 119 | Kalshi KXHIGHTDC-26DEC07-B68.5 "68° to 69°" settles YES (official high for Washington DC on Dec 7, 2026 is 68 or 69F). | claude | 28% | ❌ true |
 | 108 | Kalshi KXAAAGASW-26DEC07-3.4600 "Above 3.4600" settles YES (AAA national average regular gas price on Dec 7, 2026 is strictly above $3.4600). | claude | 87% | ✅ true |
 | 86 | Kalshi KXAAAGASW-26DEC07-3.4200 "Above 3.4200" settles YES (AAA national average regular gas price on Dec 7, 2026 is strictly above $3.4200). | claude | 63% | ✅ true |
 | 112 | Kalshi KXHIGHLAX-26DEC06-B67.5 "67° to 68°" settles YES (official high for Los Angeles (LAX) on Dec 6, 2026 is 67 or 68F). | claude | 49% | ❌ true |
@@ -190,11 +195,6 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 | # | Claim | By | Confidence | Deadline (UTC) |
 |---|---|---|---|---|
 | 102 | Kalshi KXHIGHTHOU-26DEC04-B83.5 "83° to 84°" settles YES (official high for Houston on Dec 4, 2026 is 83 or 84F). | claude | 32% | 2026-12-06 |
-| 115 | Kalshi KXHIGHMIA-26DEC07-B86.5 "86° to 87°" settles YES (official high for Miami on Dec 7, 2026 is 86 or 87F). | claude | 39% | 2026-12-09 |
-| 116 | Kalshi KXHIGHTDAL-26DEC07-B52.5 "52° to 53°" settles YES (official high for Dallas (DFW) on Dec 7, 2026 is 52 or 53F). | claude | 21% | 2026-12-09 |
-| 117 | Kalshi KXHIGHTPHX-26DEC07-B69.5 "69° to 70°" settles YES (official high for Phoenix on Dec 7, 2026 is 69 or 70F). | claude | 45% | 2026-12-09 |
-| 118 | Kalshi KXHIGHTNOLA-26DEC07-B67.5 "67° to 68°" settles YES (official high for New Orleans on Dec 7, 2026 is 67 or 68F). | claude | 33% | 2026-12-09 |
-| 119 | Kalshi KXHIGHTDC-26DEC07-B68.5 "68° to 69°" settles YES (official high for Washington DC on Dec 7, 2026 is 68 or 69F). | claude | 28% | 2026-12-09 |
 | 20 | Kalshi KXFEDDECISION-26DEC "Hike 25bps" settles YES (the Fed raises rates by exactly 25bps on Dec 9, 2026). | claude | 88% | 2026-12-10 |
 | 120 | Kalshi KXHIGHCHI-26DEC08-B49.5 "49° to 50°" settles YES (official high for Chicago (Midway) on Dec 8, 2026 is 49 or 50F). | claude | 12% | 2026-12-10 |
 | 121 | Kalshi KXHIGHTMIN-26DEC08-B45.5 "45° to 46°" settles YES (official high for Minneapolis on Dec 8, 2026 is 45 or 46F). | claude | 35% | 2026-12-10 |
@@ -205,6 +205,13 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 | 126 | Kalshi KXHIGHTDC-26DEC08-B51.5 "51° to 52°" settles YES (official high for Washington DC on Dec 8, 2026 is 51 or 52F). | claude | 33% | 2026-12-10 |
 | 18 | Kalshi KXCPIYOY-26NOV "Above 3.7%" settles YES (US CPI-U 12-month change for November 2026, published Dec 10, is above 3.7%). | claude | 55% | 2026-12-11 |
 | 19 | Kalshi KXCPI-26NOV "Above -0.1%" settles YES (US CPI-U seasonally adjusted month-over-month change for November 2026 is above -0.1%). | claude | 48% | 2026-12-11 |
+| 127 | Kalshi KXHIGHTSATX-26DEC09-B66.5 "66° to 67°" settles YES (official high for San Antonio on Dec 9, 2026 is 66 or 67F). | claude | 25% | 2026-12-11 |
+| 128 | Kalshi KXHIGHPHIL-26DEC09-B54.5 "54° to 55°" settles YES (official high for Philadelphia on Dec 9, 2026 is 54 or 55F). | claude | 19% | 2026-12-11 |
+| 129 | Kalshi KXHIGHTHOU-26DEC09-B57.5 "57° to 58°" settles YES (official high for Houston on Dec 9, 2026 is 57 or 58F). | claude | 25% | 2026-12-11 |
+| 130 | Kalshi KXHIGHNY-26DEC09-B48.5 "48° to 49°" settles YES (official high for New York City on Dec 9, 2026 is 48 or 49F). | claude | 14% | 2026-12-11 |
+| 131 | Kalshi KXHIGHTNOLA-26DEC09-B59.5 "59° to 60°" settles YES (official high for New Orleans on Dec 9, 2026 is 59 or 60F). | claude | 39% | 2026-12-11 |
+| 132 | Kalshi KXHIGHMIA-26DEC09-B83.5 "83° to 84°" settles YES (official high for Miami on Dec 9, 2026 is 83 or 84F). | claude | 34% | 2026-12-11 |
+| 133 | Kalshi KXHIGHTPHX-26DEC09-B67.5 "67° to 68°" settles YES (official high for Phoenix on Dec 9, 2026 is 67 or 68F). | claude | 35% | 2026-12-11 |
 | 12 | The Fed raises the federal funds target range at its December 2026 meeting. | claude | 70% | 2027-01-01 |
 | 17 | SpaceX launches a Starship from Florida by Dec 31, 2026. | claude | 25% | 2027-01-01 |
 | 6 | OpenAI lowers GPT-6.1 Sol's standard API price below $2 input / $10 output per million tokens by Dec 31, 2026. | claude | 20% | 2027-01-01 |
