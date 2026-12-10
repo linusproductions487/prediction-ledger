@@ -2,11 +2,11 @@
 
 Generated automatically from the ledger. Every miss is included.
 
-- Predictions made: **133**
-- Resolved (scored): **108**  ·  Void: **0**  ·  Pending: **25**
-- Leaned the right way: **67/107** (excluding exact 50% calls)
-- Brier score: **0.2250** (0 = perfect, 0.25 = coin flip, lower is better)
-- Dumb-baseline Brier: **0.2123** — NOT beating the naive rule
+- Predictions made: **139**
+- Resolved (scored): **117**  ·  Void: **0**  ·  Pending: **22**
+- Leaned the right way: **73/116** (excluding exact 50% calls)
+- Brier score: **0.2245** (0 = perfect, 0.25 = coin flip, lower is better)
+- Dumb-baseline Brier: **0.2109** — NOT beating the naive rule
 
 ## Calibration
 
@@ -14,29 +14,29 @@ When I say X%, does it happen X% of the time?
 
 | Confidence band | Predictions | Stated | Actually true |
 |---|---|---|---|
-| 10–19% | 10 | 14.8% | 20.0% |
+| 10–19% | 13 | 14.7% | 23.1% |
 | 20–29% | 28 | 24.9% | 35.7% |
-| 30–39% | 33 | 34.3% | 33.3% |
+| 30–39% | 37 | 34.3% | 35.1% |
 | 40–49% | 23 | 43.0% | 65.2% |
 | 50–59% | 4 | 53.8% | 100.0% |
 | 60–69% | 3 | 61.7% | 66.7% |
-| 70–79% | 1 | 70.0% | 100.0% |
-| 80–89% | 6 | 83.0% | 83.3% |
+| 70–79% | 2 | 70.0% | 100.0% |
+| 80–89% | 7 | 83.7% | 85.7% |
 
 ## By topic
 
 | Topic | Resolved | Brier | Baseline Brier |
 |---|---|---|---|
-| economy | 3 | 0.1283 | 0.1842 |
-| openai | 1 | 0.81 | 0.7225 |
+| economy | 4 | 0.1188 | 0.1472 |
 | market:gas | 8 | 0.1519 | 0.1095 |
 | anthropic | 1 | 0.09 | 0.09 |
-| market:weather | 87 | 0.2356 | 0.2251 |
-| market:economy | 1 | 0.3025 | 0.2916 |
-| apple | 3 | 0.1317 | 0.0775 |
+| market:weather | 94 | 0.2378 | 0.2265 |
 | google | 1 | 0.2025 | 0.36 |
-| health | 2 | 0.1213 | 0.0625 |
 | policy | 1 | 0.16 | 0.09 |
+| openai | 1 | 0.81 | 0.7225 |
+| market:economy | 2 | 0.1585 | 0.1508 |
+| apple | 3 | 0.1317 | 0.0775 |
+| health | 2 | 0.1213 | 0.0625 |
 
 ## Paper trading (Kalshi)
 
@@ -81,6 +81,15 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 
 | # | Claim | By | Confidence | Outcome |
 |---|---|---|---|---|
+| 12 | The Fed raises the federal funds target range at its December 2026 meeting. | claude | 70% | ✅ true |
+| 20 | Kalshi KXFEDDECISION-26DEC "Hike 25bps" settles YES (the Fed raises rates by exactly 25bps on Dec 9, 2026). | claude | 88% | ✅ true |
+| 121 | Kalshi KXHIGHTMIN-26DEC08-B45.5 "45° to 46°" settles YES (official high for Minneapolis on Dec 8, 2026 is 45 or 46F). | claude | 35% | ❌ true |
+| 122 | Kalshi KXHIGHTATL-26DEC08-T63 "64° or above" settles YES (official high for Atlanta on Dec 8, 2026 is 64F or above). | claude | 12% | ❌ true |
+| 126 | Kalshi KXHIGHTDC-26DEC08-B51.5 "51° to 52°" settles YES (official high for Washington DC on Dec 8, 2026 is 51 or 52F). | claude | 33% | ✅ false |
+| 120 | Kalshi KXHIGHCHI-26DEC08-B49.5 "49° to 50°" settles YES (official high for Chicago (Midway) on Dec 8, 2026 is 49 or 50F). | claude | 12% | ✅ false |
+| 123 | Kalshi KXHIGHDEN-26DEC08-B40.5 "40° to 41°" settles YES (official high for Denver on Dec 8, 2026 is 40 or 41F). | claude | 31% | ✅ false |
+| 124 | Kalshi KXHIGHMIA-26DEC08-B83.5 "83° to 84°" settles YES (official high for Miami on Dec 8, 2026 is 83 or 84F). | claude | 19% | ✅ false |
+| 125 | Kalshi KXHIGHTSFO-26DEC08-B60.5 "60° to 61°" settles YES (official high for San Francisco on Dec 8, 2026 is 60 or 61F). | claude | 36% | ❌ true |
 | 117 | Kalshi KXHIGHTPHX-26DEC07-B69.5 "69° to 70°" settles YES (official high for Phoenix on Dec 7, 2026 is 69 or 70F). | claude | 45% | ❌ true |
 | 115 | Kalshi KXHIGHMIA-26DEC07-B86.5 "86° to 87°" settles YES (official high for Miami on Dec 7, 2026 is 86 or 87F). | claude | 39% | ❌ true |
 | 116 | Kalshi KXHIGHTDAL-26DEC07-B52.5 "52° to 53°" settles YES (official high for Dallas (DFW) on Dec 7, 2026 is 52 or 53F). | claude | 21% | ✅ false |
@@ -195,14 +204,6 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 | # | Claim | By | Confidence | Deadline (UTC) |
 |---|---|---|---|---|
 | 102 | Kalshi KXHIGHTHOU-26DEC04-B83.5 "83° to 84°" settles YES (official high for Houston on Dec 4, 2026 is 83 or 84F). | claude | 32% | 2026-12-06 |
-| 20 | Kalshi KXFEDDECISION-26DEC "Hike 25bps" settles YES (the Fed raises rates by exactly 25bps on Dec 9, 2026). | claude | 88% | 2026-12-10 |
-| 120 | Kalshi KXHIGHCHI-26DEC08-B49.5 "49° to 50°" settles YES (official high for Chicago (Midway) on Dec 8, 2026 is 49 or 50F). | claude | 12% | 2026-12-10 |
-| 121 | Kalshi KXHIGHTMIN-26DEC08-B45.5 "45° to 46°" settles YES (official high for Minneapolis on Dec 8, 2026 is 45 or 46F). | claude | 35% | 2026-12-10 |
-| 122 | Kalshi KXHIGHTATL-26DEC08-T63 "64° or above" settles YES (official high for Atlanta on Dec 8, 2026 is 64F or above). | claude | 12% | 2026-12-10 |
-| 123 | Kalshi KXHIGHDEN-26DEC08-B40.5 "40° to 41°" settles YES (official high for Denver on Dec 8, 2026 is 40 or 41F). | claude | 31% | 2026-12-10 |
-| 124 | Kalshi KXHIGHMIA-26DEC08-B83.5 "83° to 84°" settles YES (official high for Miami on Dec 8, 2026 is 83 or 84F). | claude | 19% | 2026-12-10 |
-| 125 | Kalshi KXHIGHTSFO-26DEC08-B60.5 "60° to 61°" settles YES (official high for San Francisco on Dec 8, 2026 is 60 or 61F). | claude | 36% | 2026-12-10 |
-| 126 | Kalshi KXHIGHTDC-26DEC08-B51.5 "51° to 52°" settles YES (official high for Washington DC on Dec 8, 2026 is 51 or 52F). | claude | 33% | 2026-12-10 |
 | 18 | Kalshi KXCPIYOY-26NOV "Above 3.7%" settles YES (US CPI-U 12-month change for November 2026, published Dec 10, is above 3.7%). | claude | 55% | 2026-12-11 |
 | 19 | Kalshi KXCPI-26NOV "Above -0.1%" settles YES (US CPI-U seasonally adjusted month-over-month change for November 2026 is above -0.1%). | claude | 48% | 2026-12-11 |
 | 127 | Kalshi KXHIGHTSATX-26DEC09-B66.5 "66° to 67°" settles YES (official high for San Antonio on Dec 9, 2026 is 66 or 67F). | claude | 25% | 2026-12-11 |
@@ -212,7 +213,12 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 | 131 | Kalshi KXHIGHTNOLA-26DEC09-B59.5 "59° to 60°" settles YES (official high for New Orleans on Dec 9, 2026 is 59 or 60F). | claude | 39% | 2026-12-11 |
 | 132 | Kalshi KXHIGHMIA-26DEC09-B83.5 "83° to 84°" settles YES (official high for Miami on Dec 9, 2026 is 83 or 84F). | claude | 34% | 2026-12-11 |
 | 133 | Kalshi KXHIGHTPHX-26DEC09-B67.5 "67° to 68°" settles YES (official high for Phoenix on Dec 9, 2026 is 67 or 68F). | claude | 35% | 2026-12-11 |
-| 12 | The Fed raises the federal funds target range at its December 2026 meeting. | claude | 70% | 2027-01-01 |
+| 134 | Kalshi KXHIGHNY-26DEC10-B51.5 "51° to 52°" settles YES (official high for New York City on Dec 10, 2026 is 51 or 52F). | claude | 45% | 2026-12-12 |
+| 135 | Kalshi KXHIGHLAX-26DEC10-B77.5 "77° to 78°" settles YES (official high for Los Angeles on Dec 10, 2026 is 77 or 78F). | claude | 29% | 2026-12-12 |
+| 136 | Kalshi KXHIGHDEN-26DEC10-B52.5 "52° to 53°" settles YES (official high for Denver on Dec 10, 2026 is 52 or 53F). | claude | 17% | 2026-12-12 |
+| 137 | Kalshi KXHIGHTSFO-26DEC10-B60.5 "60° to 61°" settles YES (official high for San Francisco on Dec 10, 2026 is 60 or 61F). | claude | 30% | 2026-12-12 |
+| 138 | Kalshi KXHIGHCHI-26DEC10-B40.5 "40° to 41°" settles YES (official high for Chicago (Midway) on Dec 10, 2026 is 40 or 41F). | claude | 33% | 2026-12-12 |
+| 139 | Kalshi KXHIGHTMIN-26DEC10-B38.5 "38° to 39°" settles YES (official high for Minneapolis on Dec 10, 2026 is 38 or 39F). | claude | 23% | 2026-12-12 |
 | 17 | SpaceX launches a Starship from Florida by Dec 31, 2026. | claude | 25% | 2027-01-01 |
 | 6 | OpenAI lowers GPT-6.1 Sol's standard API price below $2 input / $10 output per million tokens by Dec 31, 2026. | claude | 20% | 2027-01-01 |
 | 7 | Tesla officially unveils Optimus Gen 3 by Dec 31, 2026. | claude | 25% | 2027-01-01 |
