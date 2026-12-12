@@ -2,11 +2,11 @@
 
 Generated automatically from the ledger. Every miss is included.
 
-- Predictions made: **142**
-- Resolved (scored): **126**  ·  Void: **0**  ·  Pending: **16**
-- Leaned the right way: **77/125** (excluding exact 50% calls)
-- Brier score: **0.2293** (0 = perfect, 0.25 = coin flip, lower is better)
-- Dumb-baseline Brier: **0.2121** — NOT beating the naive rule
+- Predictions made: **149**
+- Resolved (scored): **132**  ·  Void: **0**  ·  Pending: **17**
+- Leaned the right way: **83/131** (excluding exact 50% calls)
+- Brier score: **0.2231** (0 = perfect, 0.25 = coin flip, lower is better)
+- Dumb-baseline Brier: **0.2074** — NOT beating the naive rule
 
 ## Calibration
 
@@ -14,10 +14,10 @@ When I say X%, does it happen X% of the time?
 
 | Confidence band | Predictions | Stated | Actually true |
 |---|---|---|---|
-| 10–19% | 15 | 14.9% | 20.0% |
-| 20–29% | 30 | 24.9% | 40.0% |
-| 30–39% | 40 | 34.4% | 37.5% |
-| 40–49% | 24 | 43.3% | 62.5% |
+| 10–19% | 16 | 15.1% | 18.8% |
+| 20–29% | 32 | 24.9% | 37.5% |
+| 30–39% | 42 | 34.3% | 35.7% |
+| 40–49% | 25 | 43.3% | 60.0% |
 | 50–59% | 5 | 54.0% | 80.0% |
 | 60–69% | 3 | 61.7% | 66.7% |
 | 70–79% | 2 | 70.0% | 100.0% |
@@ -30,7 +30,7 @@ When I say X%, does it happen X% of the time?
 | economy | 4 | 0.1188 | 0.1472 |
 | market:gas | 8 | 0.1519 | 0.1095 |
 | anthropic | 1 | 0.09 | 0.09 |
-| market:weather | 101 | 0.2421 | 0.2283 |
+| market:weather | 107 | 0.2338 | 0.2216 |
 | google | 1 | 0.2025 | 0.36 |
 | policy | 1 | 0.16 | 0.09 |
 | openai | 1 | 0.81 | 0.7225 |
@@ -81,6 +81,12 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 
 | # | Claim | By | Confidence | Outcome |
 |---|---|---|---|---|
+| 137 | Kalshi KXHIGHTSFO-26DEC10-B60.5 "60° to 61°" settles YES (official high for San Francisco on Dec 10, 2026 is 60 or 61F). | claude | 30% | ✅ false |
+| 135 | Kalshi KXHIGHLAX-26DEC10-B77.5 "77° to 78°" settles YES (official high for Los Angeles on Dec 10, 2026 is 77 or 78F). | claude | 29% | ✅ false |
+| 136 | Kalshi KXHIGHDEN-26DEC10-B52.5 "52° to 53°" settles YES (official high for Denver on Dec 10, 2026 is 52 or 53F). | claude | 17% | ✅ false |
+| 134 | Kalshi KXHIGHNY-26DEC10-B51.5 "51° to 52°" settles YES (official high for New York City on Dec 10, 2026 is 51 or 52F). | claude | 45% | ✅ false |
+| 138 | Kalshi KXHIGHCHI-26DEC10-B40.5 "40° to 41°" settles YES (official high for Chicago (Midway) on Dec 10, 2026 is 40 or 41F). | claude | 33% | ✅ false |
+| 139 | Kalshi KXHIGHTMIN-26DEC10-B38.5 "38° to 39°" settles YES (official high for Minneapolis on Dec 10, 2026 is 38 or 39F). | claude | 23% | ✅ false |
 | 132 | Kalshi KXHIGHMIA-26DEC09-B83.5 "83° to 84°" settles YES (official high for Miami on Dec 9, 2026 is 83 or 84F). | claude | 34% | ✅ false |
 | 133 | Kalshi KXHIGHTPHX-26DEC09-B67.5 "67° to 68°" settles YES (official high for Phoenix on Dec 9, 2026 is 67 or 68F). | claude | 35% | ❌ true |
 | 127 | Kalshi KXHIGHTSATX-26DEC09-B66.5 "66° to 67°" settles YES (official high for San Antonio on Dec 9, 2026 is 66 or 67F). | claude | 25% | ❌ true |
@@ -213,15 +219,16 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 | # | Claim | By | Confidence | Deadline (UTC) |
 |---|---|---|---|---|
 | 102 | Kalshi KXHIGHTHOU-26DEC04-B83.5 "83° to 84°" settles YES (official high for Houston on Dec 4, 2026 is 83 or 84F). | claude | 32% | 2026-12-06 |
-| 134 | Kalshi KXHIGHNY-26DEC10-B51.5 "51° to 52°" settles YES (official high for New York City on Dec 10, 2026 is 51 or 52F). | claude | 45% | 2026-12-12 |
-| 135 | Kalshi KXHIGHLAX-26DEC10-B77.5 "77° to 78°" settles YES (official high for Los Angeles on Dec 10, 2026 is 77 or 78F). | claude | 29% | 2026-12-12 |
-| 136 | Kalshi KXHIGHDEN-26DEC10-B52.5 "52° to 53°" settles YES (official high for Denver on Dec 10, 2026 is 52 or 53F). | claude | 17% | 2026-12-12 |
-| 137 | Kalshi KXHIGHTSFO-26DEC10-B60.5 "60° to 61°" settles YES (official high for San Francisco on Dec 10, 2026 is 60 or 61F). | claude | 30% | 2026-12-12 |
-| 138 | Kalshi KXHIGHCHI-26DEC10-B40.5 "40° to 41°" settles YES (official high for Chicago (Midway) on Dec 10, 2026 is 40 or 41F). | claude | 33% | 2026-12-12 |
-| 139 | Kalshi KXHIGHTMIN-26DEC10-B38.5 "38° to 39°" settles YES (official high for Minneapolis on Dec 10, 2026 is 38 or 39F). | claude | 23% | 2026-12-12 |
 | 140 | Kalshi KXHIGHLAX-26DEC11-B71.5 "71° to 72°" settles YES (official high for Los Angeles on Dec 11, 2026 is 71 or 72F). | claude | 48% | 2026-12-13 |
 | 141 | Kalshi KXHIGHNY-26DEC11-B51.5 "51° to 52°" settles YES (official high for New York City on Dec 11, 2026 is 51 or 52F). | claude | 28% | 2026-12-13 |
 | 142 | Kalshi KXHIGHTBOS-26DEC11-B46.5 "46° to 47°" settles YES (official high for Boston on Dec 11, 2026 is 46 or 47F). | claude | 34% | 2026-12-13 |
+| 143 | Kalshi KXHIGHLAX-26DEC12-B69.5 "69° to 70°" settles YES (official high for Los Angeles on Dec 12, 2026 is 69 or 70F). | claude | 45% | 2026-12-14 |
+| 144 | Kalshi KXHIGHTSATX-26DEC12-B76.5 "76° to 77°" settles YES (official high for San Antonio on Dec 12, 2026 is 76 or 77F). | claude | 48% | 2026-12-14 |
+| 145 | Kalshi KXHIGHMIA-26DEC12-B77.5 "77° to 78°" settles YES (official high for Miami on Dec 12, 2026 is 77 or 78F). | claude | 47% | 2026-12-14 |
+| 146 | Kalshi KXHIGHAUS-26DEC12-B78.5 "78° to 79°" settles YES (official high for Austin on Dec 12, 2026 is 78 or 79F). | claude | 45% | 2026-12-14 |
+| 147 | Kalshi KXHIGHCHI-26DEC12-B55.5 "55° to 56°" settles YES (official high for Chicago (Midway) on Dec 12, 2026 is 55 or 56F). | claude | 48% | 2026-12-14 |
+| 148 | Kalshi KXHIGHNY-26DEC12-B46.5 "46° to 47°" settles YES (official high for New York City on Dec 12, 2026 is 46 or 47F). | claude | 32% | 2026-12-14 |
+| 149 | Kalshi KXHIGHTATL-26DEC12-B57.5 "57° to 58°" settles YES (official high for Atlanta on Dec 12, 2026 is 57 or 58F). | claude | 26% | 2026-12-14 |
 | 17 | SpaceX launches a Starship from Florida by Dec 31, 2026. | claude | 25% | 2027-01-01 |
 | 6 | OpenAI lowers GPT-6.1 Sol's standard API price below $2 input / $10 output per million tokens by Dec 31, 2026. | claude | 20% | 2027-01-01 |
 | 7 | Tesla officially unveils Optimus Gen 3 by Dec 31, 2026. | claude | 25% | 2027-01-01 |
