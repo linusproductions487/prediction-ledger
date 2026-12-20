@@ -3217,3 +3217,43 @@
 {"scan": "2026-12-20T12:02Z", "series": "KXHIGHTSFO", "date": "2026-12-20", "lead": 0, "center": 59.9, "nws": 60, "models": {"ncep_nbm_conus": 58.9, "gfs_hrrr": 60.2, "ecmwf_ifs025": 59.3, "gfs_global": 59.8, "icon_seamless": 61.2, "gem_seamless": 58.9}, "ens_mean": 59.23, "ens_sd": 0.85, "obs": 53.6, "lst_hour": 4.0}
 {"scan": "2026-12-20T12:02Z", "series": "KXHIGHTDC", "date": "2026-12-20", "lead": 0, "center": 49.0, "nws": 49, "models": {"ncep_nbm_conus": 51.2, "gfs_hrrr": 46.4, "ecmwf_ifs025": 49.1, "gfs_global": 49.6, "icon_seamless": 48.5, "gem_seamless": 47.9}, "ens_mean": 47.21, "ens_sd": 1.28, "obs": 33.8, "lst_hour": 7.0}
 {"scan": "2026-12-20T12:02Z", "series": "KXHIGHTMIN", "date": "2026-12-20", "lead": 0, "center": 41.55, "nws": 42, "models": {"ncep_nbm_conus": 41.2, "gfs_hrrr": 41.9, "ecmwf_ifs025": 38.1, "gfs_global": 37.8, "icon_seamless": 40.0, "gem_seamless": 42.4}, "ens_mean": 36.89, "ens_sd": 0.79, "obs": 37.9, "lst_hour": 6.0}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHNY", "date": "2026-12-20", "lead": 0, "center": 43.0, "nws": 43, "models": {}, "ens_mean": 41.77, "ens_sd": 1.14, "obs": 33.1, "lst_hour": 12.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHNY", "date": "2026-12-21", "lead": 1, "center": 48.0, "nws": 48, "models": {}, "ens_mean": 47.83, "ens_sd": 1.08, "obs": null, "lst_hour": 12.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHCHI", "date": "2026-12-20", "lead": 0, "center": 46.0, "nws": 46, "models": {}, "ens_mean": 43.06, "ens_sd": 0.99, "obs": 39.2, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHCHI", "date": "2026-12-21", "lead": 1, "center": 44.0, "nws": 44, "models": {}, "ens_mean": 41.0, "ens_sd": 1.46, "obs": null, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHMIA", "date": "2026-12-20", "lead": 0, "center": 72.0, "nws": 72, "models": {}, "ens_mean": 71.53, "ens_sd": 0.88, "obs": 66.2, "lst_hour": 12.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHMIA", "date": "2026-12-21", "lead": 1, "center": 76.0, "nws": 76, "models": {}, "ens_mean": 74.65, "ens_sd": 1.26, "obs": null, "lst_hour": 12.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHAUS", "date": "2026-12-20", "lead": 0, "center": 67.0, "nws": 67, "models": {}, "ens_mean": 64.83, "ens_sd": 2.07, "obs": 57.2, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHAUS", "date": "2026-12-21", "lead": 1, "center": 73.0, "nws": 73, "models": {}, "ens_mean": 69.9, "ens_sd": 2.93, "obs": null, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHLAX", "date": "2026-12-20", "lead": 0, "center": 71.0, "nws": 71, "models": {}, "ens_mean": 69.63, "ens_sd": 0.84, "obs": 60.8, "lst_hour": 9.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHLAX", "date": "2026-12-21", "lead": 1, "center": 64.0, "nws": 64, "models": {}, "ens_mean": 62.89, "ens_sd": 0.67, "obs": null, "lst_hour": 9.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHDEN", "date": "2026-12-20", "lead": 0, "center": 63.0, "nws": 63, "models": {}, "ens_mean": 59.84, "ens_sd": 3.53, "obs": 48.2, "lst_hour": 10.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHDEN", "date": "2026-12-21", "lead": 1, "center": 63.0, "nws": 63, "models": {}, "ens_mean": 59.83, "ens_sd": 1.5, "obs": null, "lst_hour": 10.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHPHIL", "date": "2026-12-20", "lead": 0, "center": 46.0, "nws": 46, "models": {}, "ens_mean": 45.23, "ens_sd": 0.53, "obs": 41.0, "lst_hour": 12.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHPHIL", "date": "2026-12-21", "lead": 1, "center": 51.0, "nws": 51, "models": {}, "ens_mean": 49.97, "ens_sd": 1.12, "obs": null, "lst_hour": 12.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTHOU", "date": "2026-12-20", "lead": 0, "center": 64.0, "nws": 64, "models": {}, "ens_mean": 62.14, "ens_sd": 1.58, "obs": 60.8, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTHOU", "date": "2026-12-21", "lead": 1, "center": 70.0, "nws": 70, "models": {}, "ens_mean": 68.74, "ens_sd": 2.11, "obs": null, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTATL", "date": "2026-12-20", "lead": 0, "center": 55.0, "nws": 55, "models": {}, "ens_mean": 54.8, "ens_sd": 0.99, "obs": 46.4, "lst_hour": 12.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTATL", "date": "2026-12-21", "lead": 1, "center": 60.0, "nws": 60, "models": {}, "ens_mean": 58.3, "ens_sd": 1.24, "obs": null, "lst_hour": 12.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTBOS", "date": "2026-12-20", "lead": 0, "center": 39.0, "nws": 39, "models": {}, "ens_mean": 36.91, "ens_sd": 1.24, "obs": 35.6, "lst_hour": 12.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTBOS", "date": "2026-12-21", "lead": 1, "center": 47.0, "nws": 47, "models": {}, "ens_mean": 45.26, "ens_sd": 0.88, "obs": null, "lst_hour": 12.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTSEA", "date": "2026-12-20", "lead": 0, "center": 38.0, "nws": 38, "models": {}, "ens_mean": 38.49, "ens_sd": 0.72, "obs": 39.2, "lst_hour": 9.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTSEA", "date": "2026-12-21", "lead": 1, "center": 39.0, "nws": 39, "models": {}, "ens_mean": 36.89, "ens_sd": 1.54, "obs": null, "lst_hour": 9.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTDAL", "date": "2026-12-20", "lead": 0, "center": 68.0, "nws": 68, "models": {}, "ens_mean": 65.03, "ens_sd": 1.37, "obs": 57.2, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTDAL", "date": "2026-12-21", "lead": 1, "center": 71.0, "nws": 71, "models": {}, "ens_mean": 66.3, "ens_sd": 2.27, "obs": null, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTOKC", "date": "2026-12-20", "lead": 0, "center": 62.0, "nws": 62, "models": {}, "ens_mean": 59.07, "ens_sd": 0.9, "obs": 51.8, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTOKC", "date": "2026-12-21", "lead": 1, "center": 67.0, "nws": 67, "models": {}, "ens_mean": 64.36, "ens_sd": 1.97, "obs": null, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTPHX", "date": "2026-12-20", "lead": 0, "center": 73.0, "nws": 73, "models": {}, "ens_mean": 71.42, "ens_sd": 1.27, "obs": 55.4, "lst_hour": 10.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTPHX", "date": "2026-12-21", "lead": 1, "center": 71.0, "nws": 71, "models": {}, "ens_mean": 67.94, "ens_sd": 1.11, "obs": null, "lst_hour": 10.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTLV", "date": "2026-12-20", "lead": 0, "center": 63.0, "nws": 63, "models": {}, "ens_mean": 64.26, "ens_sd": 0.92, "obs": 48.2, "lst_hour": 9.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTLV", "date": "2026-12-21", "lead": 1, "center": 60.0, "nws": 60, "models": {}, "ens_mean": 57.25, "ens_sd": 2.2, "obs": null, "lst_hour": 9.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTSATX", "date": "2026-12-20", "lead": 0, "center": 66.0, "nws": 66, "models": {}, "ens_mean": 63.04, "ens_sd": 2.53, "obs": 59.0, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTSATX", "date": "2026-12-21", "lead": 1, "center": 72.0, "nws": 72, "models": {}, "ens_mean": 69.43, "ens_sd": 2.36, "obs": null, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTNOLA", "date": "2026-12-20", "lead": 0, "center": 61.0, "nws": 61, "models": {}, "ens_mean": 57.99, "ens_sd": 2.55, "obs": 55.4, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTNOLA", "date": "2026-12-21", "lead": 1, "center": 68.0, "nws": 68, "models": {}, "ens_mean": 66.32, "ens_sd": 1.83, "obs": null, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTSFO", "date": "2026-12-20", "lead": 0, "center": 60.0, "nws": 60, "models": {}, "ens_mean": 59.37, "ens_sd": 1.0, "obs": 53.6, "lst_hour": 9.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTSFO", "date": "2026-12-21", "lead": 1, "center": 53.0, "nws": 53, "models": {}, "ens_mean": 52.21, "ens_sd": 1.27, "obs": null, "lst_hour": 9.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTDC", "date": "2026-12-20", "lead": 0, "center": 49.0, "nws": 49, "models": {}, "ens_mean": 47.15, "ens_sd": 1.27, "obs": 41.0, "lst_hour": 12.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTDC", "date": "2026-12-21", "lead": 1, "center": 54.0, "nws": 54, "models": {}, "ens_mean": 53.23, "ens_sd": 1.18, "obs": null, "lst_hour": 12.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTMIN", "date": "2026-12-20", "lead": 0, "center": 42.0, "nws": 42, "models": {}, "ens_mean": 37.13, "ens_sd": 0.82, "obs": 39.2, "lst_hour": 11.2}
+{"scan": "2026-12-20T17:15Z", "series": "KXHIGHTMIN", "date": "2026-12-21", "lead": 1, "center": 39.0, "nws": 39, "models": {}, "ens_mean": 35.16, "ens_sd": 1.44, "obs": null, "lst_hour": 11.2}
