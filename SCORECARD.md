@@ -2,11 +2,11 @@
 
 Generated automatically from the ledger. Every miss is included.
 
-- Predictions made: **194**
-- Resolved (scored): **176**  ·  Void: **0**  ·  Pending: **18**
-- Leaned the right way: **113/175** (excluding exact 50% calls)
-- Brier score: **0.2138** (0 = perfect, 0.25 = coin flip, lower is better)
-- Dumb-baseline Brier: **0.2019** — NOT beating the naive rule
+- Predictions made: **202**
+- Resolved (scored): **181**  ·  Void: **0**  ·  Pending: **21**
+- Leaned the right way: **115/180** (excluding exact 50% calls)
+- Brier score: **0.2161** (0 = perfect, 0.25 = coin flip, lower is better)
+- Dumb-baseline Brier: **0.2025** — NOT beating the naive rule
 
 ## Calibration
 
@@ -15,9 +15,9 @@ When I say X%, does it happen X% of the time?
 | Confidence band | Predictions | Stated | Actually true |
 |---|---|---|---|
 | 10–19% | 23 | 15.5% | 13.0% |
-| 20–29% | 43 | 24.9% | 30.2% |
-| 30–39% | 49 | 34.3% | 36.7% |
-| 40–49% | 44 | 43.9% | 56.8% |
+| 20–29% | 44 | 24.8% | 29.5% |
+| 30–39% | 51 | 34.3% | 39.2% |
+| 40–49% | 46 | 43.8% | 56.5% |
 | 50–59% | 5 | 54.0% | 80.0% |
 | 60–69% | 3 | 61.7% | 66.7% |
 | 70–79% | 2 | 70.0% | 100.0% |
@@ -31,7 +31,7 @@ When I say X%, does it happen X% of the time?
 | openai | 1 | 0.81 | 0.7225 |
 | market:gas | 8 | 0.1519 | 0.1095 |
 | anthropic | 1 | 0.09 | 0.09 |
-| market:weather | 151 | 0.2198 | 0.2111 |
+| market:weather | 156 | 0.2222 | 0.2115 |
 | market:economy | 4 | 0.2125 | 0.1439 |
 | apple | 3 | 0.1317 | 0.0775 |
 | google | 1 | 0.2025 | 0.36 |
@@ -42,8 +42,8 @@ When I say X%, does it happen X% of the time?
 
 Simulated $100 trades at the real Kalshi ask price when the prediction was locked, including Kalshi's taker fee. No real money. Rules are in PROTOCOL.md.
 
-- Trades: **43**  ·  Settled: **41**  ·  Open: **2**
-- Settled P&L: **-$914.33** on $4,223.33 risked (-21.6%)
+- Trades: **44**  ·  Settled: **42**  ·  Open: **2**
+- Settled P&L: **-$1,020.31** on $4,329.31 risked (-23.6%)
 
 | # | Market | Side | Price | Contracts | Fee | Cost | Result | P&L |
 |---|---|---|---|---|---|---|---|---|
@@ -89,12 +89,18 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 | 177 | [KXHIGHLAX-26DEC17 74° to 75°](https://kalshi.com/markets/kxhighlax) | NO | 41¢ | 243 | $4.12 | $103.75 | false | +$139.25 |
 | 178 | [KXHIGHCHI-26DEC17 34° to 35°](https://kalshi.com/markets/kxhighchi) | NO | 52¢ | 192 | $3.36 | $103.20 | true | -$103.20 |
 | 179 | [KXHIGHPHIL-26DEC17 45° to 46°](https://kalshi.com/markets/kxhighphil) | NO | 52¢ | 192 | $3.36 | $103.20 | false | +$88.80 |
-| 185 | [KXHIGHTOKC-26DEC18 48° to 49°](https://kalshi.com/markets/kxhightokc) | YES | 14¢ | 714 | $6.02 | $105.98 | open | — |
+| 185 | [KXHIGHTOKC-26DEC18 48° to 49°](https://kalshi.com/markets/kxhightokc) | YES | 14¢ | 714 | $6.02 | $105.98 | false | -$105.98 |
+| 195 | [KXHIGHTDC-26DEC20 50° to 51°](https://kalshi.com/markets/kxhightdc) | NO | 50¢ | 200 | $3.50 | $103.50 | open | — |
 
 ## Resolved
 
 | # | Claim | By | Confidence | Outcome |
 |---|---|---|---|---|
+| 187 | Kalshi KXHIGHTATL-26DEC18-B55.5 "55° to 56°" settles YES (official high for Atlanta on Dec 18, 2026 is 55 or 56F). | claude | 30% | ❌ true |
+| 188 | Kalshi KXHIGHTSEA-26DEC18-B50.5 "50° to 51°" settles YES (official high for Seattle on Dec 18, 2026 is 50 or 51F). | claude | 40% | ❌ true |
+| 186 | Kalshi KXHIGHTMIN-26DEC18-B27.5 "27° to 28°" settles YES (official high for Minneapolis on Dec 18, 2026 is 27 or 28F). | claude | 36% | ❌ true |
+| 185 | Kalshi KXHIGHTOKC-26DEC18-B48.5 "48° to 49°" settles YES (official high for Oklahoma City on Dec 18, 2026 is 48 or 49F). | claude | 20% | ✅ false |
+| 189 | Kalshi KXHIGHAUS-26DEC18-B66.5 "66° to 67°" settles YES (official high for Austin on Dec 18, 2026 is 66 or 67F). | claude | 42% | ✅ false |
 | 180 | Kalshi KXHIGHNY-26DEC17-B41.5 "41° to 42°" settles YES (official high for New York City (Central Park) on Dec 17, 2026 is 41 or 42F). | claude | 19% | ✅ false |
 | 178 | Kalshi KXHIGHCHI-26DEC17-B34.5 "34° to 35°" settles YES (official high for Chicago (Midway) on Dec 17, 2026 is 34 or 35F). | claude | 41% | ❌ true |
 | 177 | Kalshi KXHIGHLAX-26DEC17-B74.5 "74° to 75°" settles YES (official high for Los Angeles (LAX) on Dec 17, 2026 is 74 or 75F). | claude | 49% | ✅ false |
@@ -276,17 +282,20 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 
 | # | Claim | By | Confidence | Deadline (UTC) |
 |---|---|---|---|---|
-| 185 | Kalshi KXHIGHTOKC-26DEC18-B48.5 "48° to 49°" settles YES (official high for Oklahoma City on Dec 18, 2026 is 48 or 49F). | claude | 20% | 2026-12-20 |
-| 186 | Kalshi KXHIGHTMIN-26DEC18-B27.5 "27° to 28°" settles YES (official high for Minneapolis on Dec 18, 2026 is 27 or 28F). | claude | 36% | 2026-12-20 |
-| 187 | Kalshi KXHIGHTATL-26DEC18-B55.5 "55° to 56°" settles YES (official high for Atlanta on Dec 18, 2026 is 55 or 56F). | claude | 30% | 2026-12-20 |
-| 188 | Kalshi KXHIGHTSEA-26DEC18-B50.5 "50° to 51°" settles YES (official high for Seattle on Dec 18, 2026 is 50 or 51F). | claude | 40% | 2026-12-20 |
-| 189 | Kalshi KXHIGHAUS-26DEC18-B66.5 "66° to 67°" settles YES (official high for Austin on Dec 18, 2026 is 66 or 67F). | claude | 42% | 2026-12-20 |
 | 191 | Kalshi KXHIGHLAX-26DEC19-B76.5 "76° to 77°" settles YES (official high for Los Angeles (LAX) on Dec 19, 2026 is 76 or 77F). | claude | 43% | 2026-12-21 |
 | 192 | Kalshi KXHIGHMIA-26DEC19-B71.5 "71° to 72°" settles YES (official high for Miami on Dec 19, 2026 is 71 or 72F). | claude | 35% | 2026-12-21 |
+| 195 | Kalshi KXHIGHTDC-26DEC20-B50.5 "50° to 51°" settles YES (official high for Washington DC on Dec 20, 2026 is 50 or 51F). | claude | 43% | 2026-12-22 |
+| 196 | Kalshi KXHIGHCHI-26DEC20-B47.5 "47° to 48°" settles YES (official high for Chicago (Midway) on Dec 20, 2026 is 47 or 48F). | claude | 40% | 2026-12-22 |
+| 197 | Kalshi KXHIGHTMIN-26DEC20-B40.5 "40° to 41°" settles YES (official high for Minneapolis on Dec 20, 2026 is 40 or 41F). | claude | 24% | 2026-12-22 |
+| 198 | Kalshi KXHIGHAUS-26DEC20-B64.5 "64° to 65°" settles YES (official high for Austin on Dec 20, 2026 is 64 or 65F). | claude | 24% | 2026-12-22 |
+| 200 | Kalshi KXHIGHMIA-26DEC20-B72.5 "72° to 73°" settles YES (official high for Miami on Dec 20, 2026 is 72 or 73F). | claude | 31% | 2026-12-22 |
+| 201 | Kalshi KXHIGHTSEA-26DEC20-B41.5 "41° to 42°" settles YES (official high for Seattle on Dec 20, 2026 is 41 or 42F). | claude | 26% | 2026-12-22 |
+| 202 | Kalshi KXHIGHTDAL-26DEC20-B67.5 "67° to 68°" settles YES (official high for Dallas (DFW) on Dec 20, 2026 is 67 or 68F). | claude | 32% | 2026-12-22 |
 | 166 | Kalshi KXAAAGASW-26DEC21-3.3200 "Above 3.3200" settles YES (AAA national average regular gas price on Dec 21, 2026 is strictly above $3.3200). | claude | 76% | 2026-12-23 |
 | 173 | Kalshi KXAAAGASW-26DEC21-3.3000 "Above 3.3000" settles YES (AAA national average regular gas price on Dec 21, 2026 is strictly above $3.3000). | claude | 73% | 2026-12-23 |
 | 190 | Kalshi KXAAAGASW-26DEC21-3.3400 "Above 3.3400" settles YES (AAA national average regular gas price on Dec 21, 2026 is strictly above $3.3400). | claude | 50% | 2026-12-23 |
 | 194 | Kalshi KXAAAGASW-26DEC21-3.3700 "Above 3.3700" settles YES (AAA national average regular gas price on Dec 21, 2026 is strictly above $3.3700). | claude | 10% | 2026-12-23 |
+| 199 | Kalshi KXAAAGASW-26DEC21-3.3500 "Above 3.3500" settles YES (AAA national average regular gas price on Dec 21, 2026 is strictly above $3.3500). | claude | 11% | 2026-12-23 |
 | 17 | SpaceX launches a Starship from Florida by Dec 31, 2026. | claude | 25% | 2027-01-01 |
 | 6 | OpenAI lowers GPT-6.1 Sol's standard API price below $2 input / $10 output per million tokens by Dec 31, 2026. | claude | 20% | 2027-01-01 |
 | 7 | Tesla officially unveils Optimus Gen 3 by Dec 31, 2026. | claude | 25% | 2027-01-01 |
