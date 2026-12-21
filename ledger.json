@@ -3433,6 +3433,176 @@
       "baseline_confidence": 34,
       "prev_hash": "bd4e0e7ef2565659e5b1c44a6cd712a07956ec32e5be719519c173cea09c43ad",
       "hash": "273a3dad6931b153295055d9fefbc471a00ba2bc09bc9a9f4c11061df6a65936"
+    },
+    {
+      "id": 215,
+      "seq": 203,
+      "created_at": "2026-12-20T21:42:45.132988Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHLAX-26DEC21-B64.5 \"64° to 65°\" settles YES (official high for Los Angeles (LAX) on Dec 21, 2026 is 64 or 65F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHLAX-26DEC21-B64.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHLAX-26DEC21-B64.5 (event KXHIGHLAX-26DEC21): https://kalshi.com/markets/kxhighlax",
+      "confidence": 48,
+      "deadline": "2026-12-23T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "Model 36% (center 64.17: NWS 64, NBM 65.4, HRRR 61.2, ECMWF 62.3, GFS 65.6, ICON 64.6, GEM 63.4; 82 ensemble members, mean 62.96, sd 0.71; kernel sd 1.97), market mid 60.5%, blend 48%. NO costs 43c for $100 walking the book, edge 8.5c. Hand checks pass: prob_sum 1.0, 6 models, sources 61.2 to 65.6 evenly spread with no single outlier, NWS updated 21:16 UTC, neighbouring brackets within the limit (gaps 5.9 and 14.2). Caveat: raw gap 24.1 is just under the 25-point cut-off and this is again a NO against the market favourite, the pattern lessons 38 and 41 flagged; traded because the written rules qualify it.",
+      "baseline_rule": "Kalshi ask at entry: YES 61c, NO 43c (scan 2026-12-20T21:38Z, $100 order-book fill). PAPER TRADE: BUY NO, $100 at 43c (edge 9c).",
+      "baseline_confidence": 59,
+      "prev_hash": "273a3dad6931b153295055d9fefbc471a00ba2bc09bc9a9f4c11061df6a65936",
+      "hash": "fd8fa7beef14f0b2f96667e5d24aeba854b70707b41eed785a455bbd78d5a70a"
+    },
+    {
+      "id": 216,
+      "seq": 204,
+      "created_at": "2026-12-20T21:42:45.159922Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHMIA-26DEC21-B76.5 \"76° to 77°\" settles YES (official high for Miami on Dec 21, 2026 is 76 or 77F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHMIA-26DEC21-B76.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHMIA-26DEC21-B76.5 (event KXHIGHMIA-26DEC21): https://kalshi.com/markets/kxhighmia",
+      "confidence": 46,
+      "deadline": "2026-12-23T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "Model 34% (center 76.05: NWS 76, NBM 76.7, HRRR 73.5, ECMWF 74.7, GFS 78.0, ICON 77.5, GEM 72.8; 82 ensemble members, mean 74.84, sd 1.2; kernel sd 1.84), market mid 57.5%, blend 46%. NO costs 46c for $100 walking the book, edge 8c. Hand checks pass: prob_sum 1.0, 6 models, sources 72.8 to 78.0 (5.2F range) spread evenly on both sides of the bracket with no single model apart from the rest, NWS updated 20:41 UTC, neighbouring brackets within the limit (gaps 18.0 and 9.0). Caveat: raw gap 23.0, a NO against the market favourite (lessons 38, 41); traded because the written rules qualify it.",
+      "baseline_rule": "Kalshi ask at entry: YES 58c, NO 46c (scan 2026-12-20T21:38Z, $100 order-book fill). PAPER TRADE: BUY NO, $100 at 46c (edge 8c).",
+      "baseline_confidence": 56,
+      "prev_hash": "fd8fa7beef14f0b2f96667e5d24aeba854b70707b41eed785a455bbd78d5a70a",
+      "hash": "0cb769b52704390804db12fc33c350b932821c6256b1a3baa7a7b77780b3f832"
+    },
+    {
+      "id": 217,
+      "seq": 205,
+      "created_at": "2026-12-20T21:42:45.166178Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHNY-26DEC21-B49.5 \"49° to 50°\" settles YES (official high for New York City on Dec 21, 2026 is 49 or 50F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHNY-26DEC21-B49.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHNY-26DEC21-B49.5 (event KXHIGHNY-26DEC21): https://kalshi.com/markets/kxhighny",
+      "confidence": 20,
+      "deadline": "2026-12-23T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "Model 32% (center 50.66: NWS 50, NBM 51.0, HRRR 49.8, ECMWF 50.4, GFS 48.7, ICON 49.9, GEM 51.7; 82 ensemble members, mean 47.99, sd 1.09), market mid 8.5%, blend 20%. Listed as a YES candidate at 13c (edge 7c) but NOT traded: the neighbouring 53-54 bracket is model 16% against market 51.5%, a 35.7-point gap over the 25-point limit (lesson 10), and the market-implied mean 52.3 sits above every source. NWS forecast last updated 18:31 UTC. Logged for calibration only.",
+      "baseline_rule": "Kalshi ask at entry: YES 13c, NO 92c (scan 2026-12-20T21:38Z, $100 order-book fill). No trade (logged for calibration only).",
+      "baseline_confidence": 11,
+      "prev_hash": "0cb769b52704390804db12fc33c350b932821c6256b1a3baa7a7b77780b3f832",
+      "hash": "8a5c5ac8d02e90ddaf4b6d49b15f9049a74d1d767b60a82edf318c56df611b7b"
+    },
+    {
+      "id": 218,
+      "seq": 206,
+      "created_at": "2026-12-20T21:42:45.167742Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHAUS-26DEC21-T71 \"70° or below\" settles YES (official high for Austin on Dec 21, 2026 is 70F or below).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHAUS-26DEC21-T71 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHAUS-26DEC21-T71 (event KXHIGHAUS-26DEC21): https://kalshi.com/markets/kxhighaus",
+      "confidence": 43,
+      "deadline": "2026-12-23T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "Model 32% (center 72.2: NWS 71, NBM 74.4, HRRR 68.4, ECMWF 72.1, GFS 70.5, ICON 74.4, GEM 77.3; 82 ensemble members, mean 70.62, sd 2.5), market mid 54%, blend 43%. Listed as a NO candidate at 51c (edge 6c) but NOT traded: sources span 8.9F (HRRR 68.4 to GEM 77.3, GEM 2.9F above the next model), ensemble sd 2.5F, and only 0.02 contracts at the top quote. Logged for calibration only.",
+      "baseline_rule": "Kalshi ask at entry: YES 55c, NO 51c (scan 2026-12-20T21:38Z, $100 order-book fill). No trade (logged for calibration only).",
+      "baseline_confidence": 52,
+      "prev_hash": "8a5c5ac8d02e90ddaf4b6d49b15f9049a74d1d767b60a82edf318c56df611b7b",
+      "hash": "2cb7c3474f661826e145a2d13697b85f9980d266a09a9ef51a32abdab141bd4d"
+    },
+    {
+      "id": 219,
+      "seq": 207,
+      "created_at": "2026-12-20T21:42:45.167955Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHPHIL-26DEC21-B54.5 \"54° to 55°\" settles YES (official high for Philadelphia on Dec 21, 2026 is 54 or 55F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHPHIL-26DEC21-B54.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHPHIL-26DEC21-B54.5 (event KXHIGHPHIL-26DEC21): https://kalshi.com/markets/kxhighphil",
+      "confidence": 37,
+      "deadline": "2026-12-23T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "Model 27% (center 52.69: NWS 52, NBM 53.3, HRRR 49.9, ECMWF 53.1, GFS 51.1, ICON 52.2, GEM 52.3; 82 ensemble members, mean 50.27, sd 0.94), market mid 47%, blend 37%. Listed as a NO candidate at 57c (edge 6c) but NOT traded: two neighbouring brackets are over the 25-point limit (52-53 gap 32.8, 56-or-above gap 36.3; lesson 10) and the market-implied mean 55.1 sits above every source (max 53.3), so the whole event disagrees with the model. Logged for calibration only.",
+      "baseline_rule": "Kalshi ask at entry: YES 48c, NO 57c (scan 2026-12-20T21:38Z, $100 order-book fill). No trade (logged for calibration only).",
+      "baseline_confidence": 46,
+      "prev_hash": "2cb7c3474f661826e145a2d13697b85f9980d266a09a9ef51a32abdab141bd4d",
+      "hash": "4783f2da8d046bffe44e09375a7070ec685724d3fbce4a682817bfab9f707e19"
+    },
+    {
+      "id": 220,
+      "seq": 208,
+      "created_at": "2026-12-20T21:42:45.168141Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHTOKC-26DEC21-B65.5 \"65° to 66°\" settles YES (official high for Oklahoma City on Dec 21, 2026 is 65 or 66F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHTOKC-26DEC21-B65.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHTOKC-26DEC21-B65.5 (event KXHIGHTOKC-26DEC21): https://kalshi.com/markets/kxhightokc",
+      "confidence": 37,
+      "deadline": "2026-12-23T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "Model 24.5% (center 67.46: NWS 67, NBM 67.8, HRRR 64.2, ECMWF 64.2, GFS 67.3, ICON 66.4, GEM 69.2; 82 ensemble members, mean 64.17, sd 1.83), market mid 49.5%, blend 37%. Listed as a NO candidate at 57c (edge 6c) but NOT traded: the raw gap is 25.0, exactly at the cut-off; the sources split into two groups on either side of the bracket (HRRR and ECMWF at 64.2, the rest 66.4 to 69.2); the yes quote is 7c wide (46/53) and the NWS forecast was last updated 18:27 UTC. Logged for calibration only.",
+      "baseline_rule": "Kalshi ask at entry: YES 53c, NO 57c (scan 2026-12-20T21:38Z, $100 order-book fill). No trade (logged for calibration only).",
+      "baseline_confidence": 48,
+      "prev_hash": "4783f2da8d046bffe44e09375a7070ec685724d3fbce4a682817bfab9f707e19",
+      "hash": "8b063fc859c0b9494d60d621cb8ae70a76d1b833da1b159f903a16425e392714"
+    },
+    {
+      "id": 221,
+      "seq": 209,
+      "created_at": "2026-12-20T21:42:45.168281Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHCHI-26DEC21-B44.5 \"44° to 45°\" settles YES (official high for Chicago (Midway) on Dec 21, 2026 is 44 or 45F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHCHI-26DEC21-B44.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHCHI-26DEC21-B44.5 (event KXHIGHCHI-26DEC21): https://kalshi.com/markets/kxhighchi",
+      "confidence": 44,
+      "deadline": "2026-12-23T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "Model 35% (center 45.18: NWS 45, NBM 43.4, HRRR 44.2, ECMWF 40.7, GFS 43.2, ICON 45.5, GEM 46.1; 82 ensemble members, mean 40.96, sd 1.56), market mid 53.5%, blend 44%. Listed as a NO candidate at 50c (edge 6c) but NOT traded: ECMWF 40.7 is 2.5F below the next source (range 5.4F) and the ensemble mean 40.96 is 4.2F below the center, so the spread that creates the edge comes from one outlier. Logged for calibration only.",
+      "baseline_rule": "Kalshi ask at entry: YES 54c, NO 50c (scan 2026-12-20T21:38Z, $100 order-book fill). No trade (logged for calibration only).",
+      "baseline_confidence": 52,
+      "prev_hash": "8b063fc859c0b9494d60d621cb8ae70a76d1b833da1b159f903a16425e392714",
+      "hash": "ab7ba6452ee3619bba6cd6f03d71da118702a3c0be868ef5c721f4251cfe9a0a"
+    },
+    {
+      "id": 222,
+      "seq": 210,
+      "created_at": "2026-12-20T21:42:45.168422Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHTHOU-26DEC21-B70.5 \"70° to 71°\" settles YES (official high for Houston on Dec 21, 2026 is 70 or 71F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHTHOU-26DEC21-B70.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHTHOU-26DEC21-B70.5 (event KXHIGHTHOU-26DEC21): https://kalshi.com/markets/kxhighthou",
+      "confidence": 30,
+      "deadline": "2026-12-23T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "No-edge calibration call. Model 29% (center 69.52: NWS 69, NBM 69.5, HRRR 66.1, ECMWF 70.6, GFS 66.1, ICON 67.2, GEM 69.8; 82 ensemble members, mean 68.64, sd 2.1), market mid 30.5%, blend 30%. Model and market agree on this bracket; no trade.",
+      "baseline_rule": "Kalshi ask at entry: YES 31c, NO 70c (scan 2026-12-20T21:38Z, quoted asks). No trade (logged for calibration only).",
+      "baseline_confidence": 31,
+      "prev_hash": "ab7ba6452ee3619bba6cd6f03d71da118702a3c0be868ef5c721f4251cfe9a0a",
+      "hash": "60d652dede291277e20551b819d4be837ae36c0cf07d595134142a88d53c06e1"
+    },
+    {
+      "id": 223,
+      "seq": 211,
+      "created_at": "2026-12-20T21:42:45.168601Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHTSATX-26DEC21-B70.5 \"70° to 71°\" settles YES (official high for San Antonio on Dec 21, 2026 is 70 or 71F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHTSATX-26DEC21-B70.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHTSATX-26DEC21-B70.5 (event KXHIGHTSATX-26DEC21): https://kalshi.com/markets/kxhightsatx",
+      "confidence": 22,
+      "deadline": "2026-12-23T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "No-edge calibration call. Model 22% (center 70.87: NWS 70, NBM 73.3, HRRR 67.6, ECMWF 70.2, GFS 69.0, ICON 75.1, GEM 76.1; 82 ensemble members, mean 69.49, sd 1.95), market mid 22.5%, blend 22%. Model and market agree on this bracket; no trade.",
+      "baseline_rule": "Kalshi ask at entry: YES 27c, NO 82c (scan 2026-12-20T21:38Z, quoted asks). No trade (logged for calibration only).",
+      "baseline_confidence": 23,
+      "prev_hash": "60d652dede291277e20551b819d4be837ae36c0cf07d595134142a88d53c06e1",
+      "hash": "ee7479e021c9317de898962f3874e19d9f4f68115d0d231f467749c751051ea3"
+    },
+    {
+      "id": 224,
+      "seq": 212,
+      "created_at": "2026-12-20T21:42:45.168754Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHTBOS-26DEC21-B50.5 \"50° to 51°\" settles YES (official high for Boston on Dec 21, 2026 is 50 or 51F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHTBOS-26DEC21-B50.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHTBOS-26DEC21-B50.5 (event KXHIGHTBOS-26DEC21): https://kalshi.com/markets/kxhightbos",
+      "confidence": 19,
+      "deadline": "2026-12-23T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "No-edge calibration call. Model 16.5% (center 47.7: NWS 47, NBM 47.3, HRRR 45.5, ECMWF 46.6, GFS 45.5, ICON 46.5, GEM 47.8; 82 ensemble members, mean 45.28, sd 1.1), market mid 21.5%, blend 19%. Model and market are within 5 points on this bracket; no trade.",
+      "baseline_rule": "Kalshi ask at entry: YES 22c, NO 79c (scan 2026-12-20T21:38Z, quoted asks). No trade (logged for calibration only).",
+      "baseline_confidence": 22,
+      "prev_hash": "ee7479e021c9317de898962f3874e19d9f4f68115d0d231f467749c751051ea3",
+      "hash": "f4b5f57f1543ee3696357f98aa9facf4ed18e171c652af3db7079f9c246d3f46"
     }
   ],
   "resolutions": [
@@ -5607,6 +5777,30 @@
       "resolved_at": "2026-12-19T21:41:05.507541Z",
       "prev_hash": "04d246427558d3e01f9a7c17e61237456f79fb1b18410e01a9c282618d5ec887",
       "hash": "cdae817945d23d1743ea7bf043b496be42f8d2a9346db6836a8cfe523aa8adba"
+    },
+    {
+      "id": 186,
+      "seq": 182,
+      "prediction_id": 203,
+      "prediction_hash": "5a3ca310ce8ce52afbac75cfdb2f5a876916594165d25b340f8bd6b7a7d01430",
+      "outcome": "true",
+      "evidence_url": "https://kalshi.com/markets/kxhighlax",
+      "notes": "Kalshi settled yes; reported value 76.00",
+      "resolved_at": "2026-12-20T21:41:08.353393Z",
+      "prev_hash": "cdae817945d23d1743ea7bf043b496be42f8d2a9346db6836a8cfe523aa8adba",
+      "hash": "2a6425a3665c8a097909d741db0f575faf33df02ceede47e31cc2c0c0276ca40"
+    },
+    {
+      "id": 187,
+      "seq": 183,
+      "prediction_id": 204,
+      "prediction_hash": "a7bed50f317795e36ec9c27ba76a5d3a820aca23841227f2768e6edb40bf3ea1",
+      "outcome": "true",
+      "evidence_url": "https://kalshi.com/markets/kxhighmia",
+      "notes": "Kalshi settled yes; reported value 71.00",
+      "resolved_at": "2026-12-20T21:41:08.387618Z",
+      "prev_hash": "2a6425a3665c8a097909d741db0f575faf33df02ceede47e31cc2c0c0276ca40",
+      "hash": "fe7701e11fa6a3ceb778f98378e639d2dc6eb9f5ee14c8214602d14eeb8b70d4"
     }
   ],
   "lessons": [
@@ -6142,6 +6336,27 @@
         212,
         213,
         214
+      ],
+      "supersedes": null
+    },
+    {
+      "id": 42,
+      "created_at": "2026-12-20T21:49:13.958029Z",
+      "topic": "process",
+      "lesson": "On 2026-12-20 two scheduled scans (17:15 and 21:30 UTC) failed to fetch every deterministic weather model: the log shows \"HTTPError HTTP Error 429: Too Many Requests\" for the 6-, 3- and 1-model requests in all 20 cities, markets.json had an empty models list for all 40 city-days, and each center was \"median of 1 sources\" (the NWS forecast alone). The scanner still wrote a Tradeable candidates table to EDGES.md from those scans (eight rows at 21:30) with no warning in the table; only the log and the hand check for 4+ models catch it. Scans earlier in the day (04:54, 12:05) were not checked. The rescan requested by this session (21:38 UTC, three minutes after the failed scan's commit) was clean: one log line, 6 models and 82 ensemble members per city, AAA present 3.3424, so the missing-input rule did not apply and trading went ahead on that scan only. The cause of the 429s is unknown (a rate limit at the forecast-model source); the scanner was not changed. EDGES.md on the clean scan listed eight tradeable candidates; two were traded, locked 21:42 UTC: Los Angeles Dec 21 64-65 NO at 43c (seq 203; raw gap 24.1, sources 61.2 to 65.6 with no outlier, neighbours within the limit) and Miami Dec 21 76-77 NO at 46c (seq 204; raw gap 23.0, sources 72.8 to 78.0 evenly spread, neighbours within the limit). Both are again NO against the market favourite with a raw gap just under the cut-off (lessons 38, 41); traded because the written rules qualify them. Skipped by hand and logged without a trade: New York 49-50 YES at 13c (seq 205; neighbouring 53-54 gap 35.7, lesson 10), Austin 70-or-below NO at 51c (seq 206; GEM 77.3 outlier, 8.9F range, ensemble sd 2.5F), Philadelphia 54-55 NO at 57c (seq 207; neighbouring gaps 32.8 and 36.3), Oklahoma City 65-66 NO at 57c (seq 208; raw gap exactly 25.0, sources in two groups either side of the bracket), Chicago 44-45 NO at 50c (seq 209; ECMWF 40.7 outlier). Not logged: KXAAAGASM-26DEC31 above 3.30 NO at 31c, blocked by open trade seq 106. No-edge calibration calls: Houston 70-71 (seq 210), San Antonio 70-71 (seq 211), Boston 50-51 (seq 212). Settlements: two Dec 19 weather calls, neither a trade, both resolved YES: Los Angeles 76-77 (high 76; seq 191, the NO candidate skipped by hand on Dec 18 for an HRRR outlier, which would have lost) and Miami 71-72 (high 71; seq 192). Book: 46 trades, 42 settled, 18 wins, -$1,020.31 after fees; weather 38 settled, -$604.04; gas 3, -$311.99; economy 1, -$104.28. Brier, weather: blend 0.2241 vs market 0.2128 over 158 calls, so the blend is still worse than the market price alone. 17 trades have settled since the 25-trade review; the next is due at 50. Non-market predictions seq 6, 7, 9, 17 were rechecked by web search: none has resolved (GPT-6.1 Sol listed at $2/$10 on Dec 20; no Optimus Gen 3 unveil as of Dec 4 reporting; first Florida Starship flight expected in 2027 per Dec 13 reporting; the LMArena page could not be fetched, a secondary source shows Gemini 4 Carbon at #1 on Nov 22). No rule, blend weight or scanner code was changed.",
+      "evidence_prediction_ids": [
+        203,
+        204,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224
       ],
       "supersedes": null
     }
@@ -6894,6 +7109,40 @@
       "created_at": "2026-12-19T21:42:29.908326Z",
       "outcome": null,
       "pnl_cents": null
+    },
+    {
+      "prediction_id": 215,
+      "seq": 203,
+      "claim": "Kalshi KXHIGHLAX-26DEC21-B64.5 \"64° to 65°\" settles YES (official high for Los Angeles (LAX) on Dec 21, 2026 is 64 or 65F).",
+      "venue": "kalshi",
+      "event_ticker": "KXHIGHLAX-26DEC21",
+      "outcome_label": "64° to 65°",
+      "market_url": "https://kalshi.com/markets/kxhighlax",
+      "side": "no",
+      "price_cents": 43,
+      "contracts": 232,
+      "fee_cents": 399,
+      "cost_cents": 10375,
+      "created_at": "2026-12-20T21:42:45.150223Z",
+      "outcome": null,
+      "pnl_cents": null
+    },
+    {
+      "prediction_id": 216,
+      "seq": 204,
+      "claim": "Kalshi KXHIGHMIA-26DEC21-B76.5 \"76° to 77°\" settles YES (official high for Miami on Dec 21, 2026 is 76 or 77F).",
+      "venue": "kalshi",
+      "event_ticker": "KXHIGHMIA-26DEC21",
+      "outcome_label": "76° to 77°",
+      "market_url": "https://kalshi.com/markets/kxhighmia",
+      "side": "no",
+      "price_cents": 46,
+      "contracts": 217,
+      "fee_cents": 378,
+      "cost_cents": 10360,
+      "created_at": "2026-12-20T21:42:45.165680Z",
+      "outcome": null,
+      "pnl_cents": null
     }
   ],
   "scorecard_by_topic": [
@@ -6931,11 +7180,11 @@
     },
     {
       "topic": "market:weather",
-      "resolved": 156,
-      "pct_true": 37.8,
+      "resolved": 158,
+      "pct_true": 38.6,
       "avg_confidence": 32.1,
-      "brier_score": 0.2222,
-      "baseline_brier": 0.2115
+      "brier_score": 0.2241,
+      "baseline_brier": 0.2128
     },
     {
       "topic": "market:economy",
@@ -6981,9 +7230,9 @@
   "scorecard_by_author": [
     {
       "made_by": "claude",
-      "resolved": 181,
-      "brier_score": 0.2161,
-      "baseline_brier": 0.2025
+      "resolved": 183,
+      "brier_score": 0.2178,
+      "baseline_brier": 0.2037
     }
   ],
   "calibration": [
@@ -7001,15 +7250,15 @@
     },
     {
       "band_start": 30,
-      "n": 51,
+      "n": 52,
       "stated_pct": 34.3,
-      "actual_pct": 39.2
+      "actual_pct": 40.4
     },
     {
       "band_start": 40,
-      "n": 46,
+      "n": 47,
       "stated_pct": 43.8,
-      "actual_pct": 56.5
+      "actual_pct": 57.4
     },
     {
       "band_start": 50,
@@ -7039,13 +7288,13 @@
   "db_verify": [
     {
       "chain": "predictions",
-      "entries": 202,
+      "entries": 212,
       "valid": true,
       "first_bad_seq": null
     },
     {
       "chain": "resolutions",
-      "entries": 181,
+      "entries": 183,
       "valid": true,
       "first_bad_seq": null
     }
