@@ -2,11 +2,11 @@
 
 Generated automatically from the ledger. Every miss is included.
 
-- Predictions made: **284**
-- Resolved (scored): **266**  ·  Void: **0**  ·  Pending: **18**
-- Leaned the right way: **167/264** (excluding exact 50% calls)
-- Brier score: **0.2159** (0 = perfect, 0.25 = coin flip, lower is better)
-- Dumb-baseline Brier: **0.2043** — NOT beating the naive rule
+- Predictions made: **289**
+- Resolved (scored): **274**  ·  Void: **0**  ·  Pending: **15**
+- Leaned the right way: **175/272** (excluding exact 50% calls)
+- Brier score: **0.2137** (0 = perfect, 0.25 = coin flip, lower is better)
+- Dumb-baseline Brier: **0.2024** — NOT beating the naive rule
 
 ## Calibration
 
@@ -14,11 +14,11 @@ When I say X%, does it happen X% of the time?
 
 | Confidence band | Predictions | Stated | Actually true |
 |---|---|---|---|
-| 10–19% | 31 | 15.1% | 9.7% |
-| 20–29% | 64 | 24.9% | 32.8% |
-| 30–39% | 79 | 34.2% | 40.5% |
-| 40–49% | 66 | 43.8% | 54.5% |
-| 50–59% | 8 | 53.8% | 62.5% |
+| 10–19% | 32 | 15.2% | 9.4% |
+| 20–29% | 65 | 25.0% | 32.3% |
+| 30–39% | 82 | 34.2% | 39.0% |
+| 40–49% | 67 | 43.9% | 53.7% |
+| 50–59% | 10 | 53.4% | 70.0% |
 | 60–69% | 3 | 61.7% | 66.7% |
 | 70–79% | 4 | 72.3% | 100.0% |
 | 80–89% | 11 | 84.1% | 90.9% |
@@ -29,9 +29,9 @@ When I say X%, does it happen X% of the time?
 |---|---|---|---|
 | economy | 4 | 0.1188 | 0.1472 |
 | openai | 1 | 0.81 | 0.7225 |
-| market:gas | 19 | 0.1087 | 0.0985 |
+| market:gas | 24 | 0.1234 | 0.1152 |
 | anthropic | 1 | 0.09 | 0.09 |
-| market:weather | 230 | 0.2267 | 0.216 |
+| market:weather | 233 | 0.2248 | 0.2142 |
 | market:economy | 4 | 0.2125 | 0.1439 |
 | apple | 3 | 0.1317 | 0.0775 |
 | google | 1 | 0.2025 | 0.36 |
@@ -42,8 +42,8 @@ When I say X%, does it happen X% of the time?
 
 Simulated $100 trades at the real Kalshi ask price when the prediction was locked, including Kalshi's taker fee. No real money. Rules are in PROTOCOL.md.
 
-- Trades: **56**  ·  Settled: **55**  ·  Open: **1**
-- Settled P&L: **-$893.62** on $5,668.62 risked (-15.8%)
+- Trades: **57**  ·  Settled: **56**  ·  Open: **1**
+- Settled P&L: **-$998.62** on $5,773.62 risked (-17.3%)
 
 | # | Market | Side | Price | Contracts | Fee | Cost | Result | P&L |
 |---|---|---|---|---|---|---|---|---|
@@ -75,7 +75,7 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 | 92 | [KXHIGHTATL-26DEC02 63° to 64°](https://kalshi.com/markets/kxhightatl) | NO | 47¢ | 212 | $3.70 | $103.34 | true | -$103.34 |
 | 99 | [KXHIGHCHI-26DEC04 58° to 59°](https://kalshi.com/markets/kxhighchi) | NO | 54¢ | 185 | $3.22 | $103.12 | false | +$81.88 |
 | 105 | [KXHIGHNY-26DEC05 65° to 66°](https://kalshi.com/markets/kxhighny) | NO | 46¢ | 217 | $3.78 | $103.60 | true | -$103.60 |
-| 106 | [KXAAAGASM-26DEC31 Above 3.50](https://kalshi.com/markets/kxaaagasm) | YES | 28¢ | 357 | $5.04 | $105.00 | open | — |
+| 106 | [KXAAAGASM-26DEC31 Above 3.50](https://kalshi.com/markets/kxaaagasm) | YES | 28¢ | 357 | $5.04 | $105.00 | false | -$105.00 |
 | 150 | [KXHIGHTOKC-26DEC13 41° or below](https://kalshi.com/markets/kxhightokc) | NO | 71¢ | 140 | $2.02 | $101.42 | false | +$38.58 |
 | 151 | [KXHIGHTDC-26DEC13 57° to 58°](https://kalshi.com/markets/kxhightdc) | NO | 49¢ | 204 | $3.57 | $103.53 | true | -$103.53 |
 | 152 | [KXHIGHTNOLA-26DEC13 66° or below](https://kalshi.com/markets/kxhightnola) | NO | 74¢ | 135 | $1.82 | $101.72 | false | +$33.28 |
@@ -103,11 +103,20 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 | 257 | [KXHIGHLAX-26DEC27 71° to 72°](https://kalshi.com/markets/kxhighlax) | NO | 53¢ | 188 | $3.28 | $102.92 | true | -$102.92 |
 | 258 | [KXHIGHTOKC-26DEC27 56° to 57°](https://kalshi.com/markets/kxhightokc) | NO | 64¢ | 156 | $2.52 | $102.36 | false | +$53.64 |
 | 259 | [KXHIGHNY-26DEC27 46° to 47°](https://kalshi.com/markets/kxhighny) | NO | 56¢ | 178 | $3.08 | $102.76 | true | -$102.76 |
+| 285 | [KXAAAGASM-27JAN31 Above $3.60](https://kalshi.com/markets/kxaaagasm) | NO | 80¢ | 125 | $1.40 | $101.40 | open | — |
 
 ## Resolved
 
 | # | Claim | By | Confidence | Outcome |
 |---|---|---|---|---|
+| 267 | Kalshi KXAAAGASM-26DEC31-3.32 "Above 3.32" settles YES (AAA national average regular gas price on Dec 31, 2026 is strictly above $3.32). | claude | 51% | ✅ true |
+| 256 | Kalshi KXAAAGASM-26DEC31-3.34 "Above 3.34" settles YES (AAA national average regular gas price on Dec 31, 2026 is strictly above $3.34). | claude | 49% | ✅ false |
+| 193 | Kalshi KXAAAGASM-26DEC31-3.400 "Above 3.40" settles YES (AAA national average regular gas price on Dec 31, 2026 is strictly above $3.40). | claude | 27% | ✅ false |
+| 106 | Kalshi KXAAAGASM-26DEC31-3.50 "Above 3.50" settles YES (AAA national average regular gas price on Dec 31, 2026 is strictly above $3.50). | claude | 35% | ✅ false |
+| 87 | Kalshi KXAAAGASM-26DEC31-3.30 "Above 3.30" settles YES (AAA national average regular gas price on Dec 31, 2026 is strictly above $3.30). | claude | 53% | ✅ true |
+| 279 | Kalshi KXHIGHTMIN-26DEC30-B36.5 "36° to 37°" settles YES (official high for Minneapolis on Dec 30, 2026 is 36 or 37F). | claude | 31% | ✅ false |
+| 278 | Kalshi KXHIGHTATL-26DEC30-B48.5 "48° to 49°" settles YES (official high for Atlanta on Dec 30, 2026 is 48 or 49F). | claude | 18% | ✅ false |
+| 280 | Kalshi KXHIGHTSFO-26DEC30-B58.5 "58° to 59°" settles YES (official high for San Francisco on Dec 30, 2026 is 58 or 59F). | claude | 32% | ✅ false |
 | 273 | Kalshi KXHIGHPHIL-26DEC29-B48.5 "48° to 49°" settles YES (official high for Philadelphia on Dec 29, 2026 is 48 or 49F). | claude | 49% | ❌ true |
 | 274 | Kalshi KXHIGHAUS-26DEC29-B58.5 "58° to 59°" settles YES (official high for Austin on Dec 29, 2026 is 58 or 59F). | claude | 27% | ❌ true |
 | 275 | Kalshi KXHIGHLAX-26DEC29-B64.5 "64° to 65°" settles YES (official high for Los Angeles (LAX) on Dec 29, 2026 is 64 or 65F). | claude | 38% | ✅ false |
@@ -383,17 +392,14 @@ Simulated $100 trades at the real Kalshi ask price when the prediction was locke
 | 6 | OpenAI lowers GPT-6.1 Sol's standard API price below $2 input / $10 output per million tokens by Dec 31, 2026. | claude | 20% | 2027-01-01 |
 | 7 | Tesla officially unveils Optimus Gen 3 by Dec 31, 2026. | claude | 25% | 2027-01-01 |
 | 9 | An open-weights model ranks #1 on LMArena's overall text leaderboard at any point by Dec 31, 2026. | claude | 15% | 2027-01-01 |
-| 278 | Kalshi KXHIGHTATL-26DEC30-B48.5 "48° to 49°" settles YES (official high for Atlanta on Dec 30, 2026 is 48 or 49F). | claude | 18% | 2027-01-01 |
-| 279 | Kalshi KXHIGHTMIN-26DEC30-B36.5 "36° to 37°" settles YES (official high for Minneapolis on Dec 30, 2026 is 36 or 37F). | claude | 31% | 2027-01-01 |
-| 280 | Kalshi KXHIGHTSFO-26DEC30-B58.5 "58° to 59°" settles YES (official high for San Francisco on Dec 30, 2026 is 58 or 59F). | claude | 32% | 2027-01-01 |
-| 87 | Kalshi KXAAAGASM-26DEC31-3.30 "Above 3.30" settles YES (AAA national average regular gas price on Dec 31, 2026 is strictly above $3.30). | claude | 53% | 2027-01-02 |
-| 106 | Kalshi KXAAAGASM-26DEC31-3.50 "Above 3.50" settles YES (AAA national average regular gas price on Dec 31, 2026 is strictly above $3.50). | claude | 35% | 2027-01-02 |
-| 193 | Kalshi KXAAAGASM-26DEC31-3.400 "Above 3.40" settles YES (AAA national average regular gas price on Dec 31, 2026 is strictly above $3.40). | claude | 27% | 2027-01-02 |
-| 256 | Kalshi KXAAAGASM-26DEC31-3.34 "Above 3.34" settles YES (AAA national average regular gas price on Dec 31, 2026 is strictly above $3.34). | claude | 49% | 2027-01-02 |
-| 267 | Kalshi KXAAAGASM-26DEC31-3.32 "Above 3.32" settles YES (AAA national average regular gas price on Dec 31, 2026 is strictly above $3.32). | claude | 51% | 2027-01-02 |
 | 282 | Kalshi KXHIGHNY-26DEC31-B46.5 "46° to 47°" settles YES (official high for New York City on Dec 31, 2026 is 46 or 47F). | claude | 29% | 2027-01-02 |
 | 283 | Kalshi KXHIGHTHOU-26DEC31-B73.5 "73° to 74°" settles YES (official high for Houston on Dec 31, 2026 is 73 or 74F). | claude | 31% | 2027-01-02 |
 | 284 | Kalshi KXHIGHPHIL-26DEC31-B46.5 "46° to 47°" settles YES (official high for Philadelphia on Dec 31, 2026 is 46 or 47F). | claude | 39% | 2027-01-02 |
+| 286 | Kalshi KXHIGHTATL-27JAN01-B58.5 "58° to 59°" settles YES (official high for Atlanta on Jan 1, 2027 is 58 or 59F). | claude | 35% | 2027-01-03 |
+| 287 | Kalshi KXAAAGASD-27JAN01-3.3350 "Above $3.3350" settles YES (AAA national average regular gas price on Jan 1, 2027 is strictly above $3.3350). | claude | 51% | 2027-01-03 |
+| 288 | Kalshi KXHIGHCHI-27JAN01-B45.5 "45° to 46°" settles YES (official high for Chicago on Jan 1, 2027 is 45 or 46F). | claude | 36% | 2027-01-03 |
+| 289 | Kalshi KXHIGHTSATX-27JAN01-B77.5 "77° to 78°" settles YES (official high for San Antonio on Jan 1, 2027 is 77 or 78F). | claude | 35% | 2027-01-03 |
 | 271 | Kalshi KXAAAGASW-27JAN04-3.3600 "Above 3.3600" settles YES (AAA national average regular gas price on Jan 4, 2027 is strictly above $3.3600). | claude | 17% | 2027-01-06 |
 | 277 | Kalshi KXAAAGASW-27JAN04-3.3400 "Above 3.3400" settles YES (AAA national average regular gas price on Jan 4, 2027 is strictly above $3.3400). | claude | 46% | 2027-01-06 |
 | 281 | Kalshi KXAAAGASW-27JAN04-3.3200 "Above 3.3200" settles YES (AAA national average regular gas price on Jan 4, 2027 is strictly above $3.3200). | claude | 75% | 2027-01-06 |
+| 285 | Kalshi KXAAAGASM-27JAN31-3.60 "Above $3.60" settles YES (AAA national average regular gas price on Jan 31, 2027 is strictly above $3.60). | claude | 13% | 2027-02-02 |
