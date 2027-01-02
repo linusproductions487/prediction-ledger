@@ -4912,6 +4912,74 @@
       "baseline_confidence": 43,
       "prev_hash": "b3930ec25c534e5aafd5b21ad13f5a756a76a6fda531218b71d7242112235899",
       "hash": "45d1d31ff05fbafdbc7caa1ef2981cde6ae584c4fe5ddd6308c19189c5e215ad"
+    },
+    {
+      "id": 302,
+      "seq": 290,
+      "created_at": "2027-01-01T21:41:16.879210Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHTOKC-27JAN02-B68.5 \"68° to 69°\" settles YES (official high for Oklahoma City on Jan 2, 2027 is 68 or 69F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHTOKC-27JAN02-B68.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHTOKC-27JAN02-B68.5 (event KXHIGHTOKC-27JAN02): https://kalshi.com/markets/kxhightokc",
+      "confidence": 30,
+      "deadline": "2027-01-04T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "Model 18.7% (center 66.4: NWS 66, NBM 68.0, HRRR 63.1, ECMWF 64.2, GFS 64.4, ICON 71.4, GEM 71.0; 82 ensemble members, ens mean 63.4, kernel sd 3.1; calibration bias +0.48 on 42 days), market mid 41.5%, blend 30.1%. Listed as a tradeable NO at 60c on a $100 fill (edge 9.9c, raw gap 22.8), the largest weather candidate in the scan. Not traded: the weather stop rule (lesson 49, 51 settled weather trades losing after fees) is still in force pending the owner's decision. Independently, the sources are split into two groups (63.1 to 64.4 and 71.0 to 71.4, NBM 68.0 between them), a 8.3F range. Logged for calibration only.",
+      "baseline_rule": "Kalshi ask at entry: YES 43c, NO 60c (scan 2027-01-01T21:38Z, $100 order-book fill (NO), quoted YES ask). No trade (logged for calibration only).",
+      "baseline_confidence": 42,
+      "prev_hash": "45d1d31ff05fbafdbc7caa1ef2981cde6ae584c4fe5ddd6308c19189c5e215ad",
+      "hash": "6095f67759a0aab86a8c059d2431b0e0f79ee1b56a4fa74dcee1569ac2eceb9c"
+    },
+    {
+      "id": 303,
+      "seq": 291,
+      "created_at": "2027-01-01T21:41:16.896777Z",
+      "topic": "market:gas",
+      "claim": "Kalshi KXAAAGASD-27JAN02-3.3400 \"Above $3.3400\" settles YES (AAA national average regular gas price on Jan 2, 2027 is strictly above $3.3400).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXAAAGASD-27JAN02-3.3400 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXAAAGASD-27JAN02-3.3400 (event KXAAAGASD-27JAN02): https://kalshi.com/markets/kxaaagasd",
+      "confidence": 11,
+      "deadline": "2027-01-04T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "Model 19.7% (AR(1) on daily AAA changes: AAA 3.3345 on Jan 1, 3.3380 on Dec 31, rho 0.716, sigma 0.88c/day on 36 history days; 1-day mean 3.3325, sd 0.88c; rbob not used by design), market mid 1.5%, blend 10.6%. Listed as a tradeable YES at 3c on a $100 fill (edge 7.6c, raw gap 18.2). Skipped by hand under lesson 10: the neighbouring 3.3300 strike has a raw gap of 37.4 (model 61.2%, market 98.5%), over the 25-point limit, and the market strip (98.5% above 3.33, 48% above 3.335, 1.5% above 3.34) is far tighter than the model 1-day sd, as on earlier days (lessons 39, 51). Logged for calibration only.",
+      "baseline_rule": "Kalshi ask at entry: YES 3c, NO 99c (scan 2027-01-01T21:38Z, $100 order-book fill (YES), quoted NO ask). No trade (logged for calibration only).",
+      "baseline_confidence": 2,
+      "prev_hash": "6095f67759a0aab86a8c059d2431b0e0f79ee1b56a4fa74dcee1569ac2eceb9c",
+      "hash": "d773ee895843d01d6a08e2eaeb7007ef5b4a636ee55a2a6c7c1fef1f8d32c0ff"
+    },
+    {
+      "id": 304,
+      "seq": 292,
+      "created_at": "2027-01-01T21:41:16.903638Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHTPHX-27JAN02-B64.5 \"64° to 65°\" settles YES (official high for Phoenix on Jan 2, 2027 is 64 or 65F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHTPHX-27JAN02-B64.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHTPHX-27JAN02-B64.5 (event KXHIGHTPHX-27JAN02): https://kalshi.com/markets/kxhightphx",
+      "confidence": 42,
+      "deadline": "2027-01-04T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "No-edge calibration call. Model 40.6% (center 64.7: NWS 64, NBM 63.6, HRRR 64.1, ECMWF 60.9, GFS 64.6, ICON 62.8, GEM 61.1; 82 ensemble members, ens mean 60.7, kernel sd 1.4; calibration bias +1.07 on 42 days), market mid 42.5%, blend 41.5%. Quoted asks YES 45c, NO 60c; edge negative on both sides (-3.5c, -1.5c), under the 5c rule. No trade.",
+      "baseline_rule": "Kalshi ask at entry: YES 45c, NO 60c (scan 2027-01-01T21:38Z, quoted asks). No trade (logged for calibration only).",
+      "baseline_confidence": 43,
+      "prev_hash": "d773ee895843d01d6a08e2eaeb7007ef5b4a636ee55a2a6c7c1fef1f8d32c0ff",
+      "hash": "a5bb1d0bcda0040bd5d5f402c416c7248f7f98142a088d7c39f2799c4283a74e"
+    },
+    {
+      "id": 305,
+      "seq": 293,
+      "created_at": "2027-01-01T21:41:16.905199Z",
+      "topic": "market:weather",
+      "claim": "Kalshi KXHIGHCHI-27JAN02-B42.5 \"42° to 43°\" settles YES (official high for Chicago on Jan 2, 2027 is 42 or 43F).",
+      "resolution_criteria": "TRUE if Kalshi settles market KXHIGHCHI-27JAN02-B42.5 as YES; FALSE if it settles NO.",
+      "source_of_truth": "Kalshi market KXHIGHCHI-27JAN02-B42.5 (event KXHIGHCHI-27JAN02): https://kalshi.com/markets/kxhighchi",
+      "confidence": 32,
+      "deadline": "2027-01-04T17:00:00.000000Z",
+      "made_by": "claude",
+      "rationale": "No-edge calibration call. Model 33.6% (center 42.2: NWS 42, NBM 41.3, HRRR 40.3, ECMWF 38.3, GFS 42.4, ICON 39.4, GEM 42.1; 82 ensemble members, ens mean 39.0, kernel sd 1.43; calibration bias +0.65 on 42 days), market mid 30.5%, blend 32.1%. Quoted asks YES 31c, NO 70c; edge +1.0c YES, -2.0c NO, under the 5c rule. No trade. (The same event's 44-45 YES at 6c was listed as tradeable, edge 5.0c; not traded under the weather stop rule, lesson 49.)",
+      "baseline_rule": "Kalshi ask at entry: YES 31c, NO 70c (scan 2027-01-01T21:38Z, quoted asks). No trade (logged for calibration only).",
+      "baseline_confidence": 31,
+      "prev_hash": "a5bb1d0bcda0040bd5d5f402c416c7248f7f98142a088d7c39f2799c4283a74e",
+      "hash": "bf59bd25be960e7ea24e9cb791edf1cdff5c6d181cf15acb600f8801087887f2"
     }
   ],
   "resolutions": [
@@ -8202,6 +8270,102 @@
       "resolved_at": "2026-12-31T21:43:40.457024Z",
       "prev_hash": "627b8208a0600912733812a220a629543e687f42e26da4640e85fb819626513f",
       "hash": "fcc6bf257a5e574c38e29fa14d4c2cb33334be45f40b2c3e3cd5db32f5f0ec12"
+    },
+    {
+      "id": 279,
+      "seq": 275,
+      "prediction_id": 296,
+      "prediction_hash": "8c2b32bdde4a7b233a8a0e0886cfcf0586bece531cefc124b2a8b752fc9a4e30",
+      "outcome": "true",
+      "evidence_url": "https://kalshi.com/markets/kxhighphil",
+      "notes": "Kalshi settled yes; reported value 47.00",
+      "resolved_at": "2027-01-01T21:41:31.085517Z",
+      "prev_hash": "fcc6bf257a5e574c38e29fa14d4c2cb33334be45f40b2c3e3cd5db32f5f0ec12",
+      "hash": "f3ff88098da41a4f45d3ebb0903a12d0db7f307e12529faee5a02dc4de8e3d60"
+    },
+    {
+      "id": 280,
+      "seq": 276,
+      "prediction_id": 295,
+      "prediction_hash": "511282f1e3bdd7c50d2f8ab3aab6c9325858b48d1ac7e72a9c6082f78e3c1661",
+      "outcome": "true",
+      "evidence_url": "https://kalshi.com/markets/kxhighthou",
+      "notes": "Kalshi settled yes; reported value 73.00",
+      "resolved_at": "2027-01-01T21:41:31.105138Z",
+      "prev_hash": "f3ff88098da41a4f45d3ebb0903a12d0db7f307e12529faee5a02dc4de8e3d60",
+      "hash": "338d618025c9c135e2b2677852aa31f4fb8989f78d0a66a3f76e94de8f506251"
+    },
+    {
+      "id": 281,
+      "seq": 277,
+      "prediction_id": 294,
+      "prediction_hash": "f77fd2c58a55c8fdd205605b143f60de6217ed5a4258742947d7bf46f7ca1217",
+      "outcome": "true",
+      "evidence_url": "https://kalshi.com/markets/kxhighny",
+      "notes": "Kalshi settled yes; reported value 47.00",
+      "resolved_at": "2027-01-01T21:41:31.108148Z",
+      "prev_hash": "338d618025c9c135e2b2677852aa31f4fb8989f78d0a66a3f76e94de8f506251",
+      "hash": "3812597cc61fe8aa0a8b70ffbc10ea1fc44b9a8f80f755277fc7082be4f48617"
+    },
+    {
+      "id": 282,
+      "seq": 278,
+      "prediction_id": 299,
+      "prediction_hash": "dd44d6bc6faea4a9dc93331c5758ef1b15fb2ea9bde845684c67819f54075733",
+      "outcome": "false",
+      "evidence_url": "https://kalshi.com/markets/kxaaagasd",
+      "notes": "Kalshi settled no; reported value 3.3345",
+      "resolved_at": "2027-01-01T21:41:31.108997Z",
+      "prev_hash": "3812597cc61fe8aa0a8b70ffbc10ea1fc44b9a8f80f755277fc7082be4f48617",
+      "hash": "6fbca04c03fd84b391d7630a13999d951564a7636c15c37026fcbfab54ae8e60"
+    },
+    {
+      "id": 283,
+      "seq": 279,
+      "prediction_id": 15,
+      "prediction_hash": "0983d83597f4aa6ce4f3157770753cfb0a3ab07cd83c90d87f50e10d1fc557a5",
+      "outcome": "true",
+      "evidence_url": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html",
+      "notes": "On Thursday 2026-12-31 Tesla posted an official video from its main X account (x.com/Tesla/status/2138675713834365309) presenting the robot as \"Optimus Gen 3\": several units playing soccer, carrying a couch and sorting groceries, described by Tesla as autonomous with no teleoperation. Yahoo Finance (published 2026-12-31 11:05 PST): \"Tesla on Thursday showed its third-generation Optimus humanoid robot in action for the first time\". Humanoids Daily (2026-12-31 17:16 UTC) quotes the post and the Gen 3 name. An official video/post counts under the criteria; it came on the last day of the window. Checked 2027-01-01.",
+      "resolved_at": "2027-01-01T21:47:20.492632Z",
+      "prev_hash": "6fbca04c03fd84b391d7630a13999d951564a7636c15c37026fcbfab54ae8e60",
+      "hash": "f304ed276cf0b2a753bf20474bda109c47a74287d22d91195c552cabb463725e"
+    },
+    {
+      "id": 284,
+      "seq": 280,
+      "prediction_id": 14,
+      "prediction_hash": "a5d3edfbab053aac87645519b805ba83d5bc513fd85ee3ea8393b97ab389b2bc",
+      "outcome": "false",
+      "evidence_url": "https://costperprompt.com/models/openai-gpt-6-1-sol",
+      "notes": "GPT-6.1 Sol standard API price was still $2.00/M input and $10.00/M output at the deadline, i.e. not below either threshold. Price tracker (updated 2027-01-01): the price \"has not moved since we began tracking it on Sep 30, 2026\"; pricepertoken.com shows the same $2/$10, and OpenAI's launch post (openai.com/index/introducing-gpt-6-1-sol/) states $2/$10. The named source openai.com/api/pricing could not be fetched from this session, so the verdict rests on the trackers and the launch post. Checked 2027-01-01.",
+      "resolved_at": "2027-01-01T21:47:20.510898Z",
+      "prev_hash": "f304ed276cf0b2a753bf20474bda109c47a74287d22d91195c552cabb463725e",
+      "hash": "7d37386bc0f27ed80842afde76fdebd4bdc7005384ba6ceda21235ea36b90fb4"
+    },
+    {
+      "id": 285,
+      "seq": 281,
+      "prediction_id": 17,
+      "prediction_hash": "8f0fe4ea6a523825b4632c4c469b4160494264cce50b3cfec31084796bfc42e4",
+      "outcome": "false",
+      "evidence_url": "https://www.benchleader.com/benchmarks/lmarena_text",
+      "notes": "No open-weights model held #1 on LMArena's overall text leaderboard between 2026-10-03 and 2026-12-31. At the end of the window #1 was GPT-6.3 Astra (OpenAI, closed weights) at about 1550, and the best open-weights model was Kimi K3 near 1488 to 1500, outside the top ten (benchleader.com snapshot of the board as updated 2026-12-28; swfte.com/lmarena agrees on Kimi K3). The weekly checks recorded in earlier lessons never found an open-weights leader. Checked 2027-01-01.",
+      "resolved_at": "2027-01-01T21:47:20.511226Z",
+      "prev_hash": "7d37386bc0f27ed80842afde76fdebd4bdc7005384ba6ceda21235ea36b90fb4",
+      "hash": "c2e4cbff9b6d32da311c8b0580d212c1d0eb7e47e2f09f4a9ae4496afda4f6b9"
+    },
+    {
+      "id": 286,
+      "seq": 282,
+      "prediction_id": 25,
+      "prediction_hash": "539df4b2133d715eb4d630846351a45e59b8a2be181d9c3ac7ecdf5ee73fc93a",
+      "outcome": "false",
+      "evidence_url": "https://teslanorth.com/2026/12/24/spacex-starship-first-florida-launch-january-27/",
+      "notes": "No Starship lifted off from a Florida site by 2026-12-31. Reporting of 2026-12-24: the first Florida Starship launch \"is now penciled in for January 27, 2027\" per an FAA planning slide, a planning date that SpaceX has not confirmed. Checked 2027-01-01.",
+      "resolved_at": "2027-01-01T21:47:20.512596Z",
+      "prev_hash": "c2e4cbff9b6d32da311c8b0580d212c1d0eb7e47e2f09f4a9ae4496afda4f6b9",
+      "hash": "898609b1267d7db16c24ad72a71d6d2215dbb4c2c1605aa891b1920c6c4108e7"
     }
   ],
   "lessons": [
@@ -8969,6 +9133,27 @@
         290,
         291,
         292
+      ],
+      "supersedes": null
+    },
+    {
+      "id": 53,
+      "created_at": "2027-01-01T21:47:40.836681Z",
+      "topic": "process",
+      "lesson": "On the 2027-01-01 21:38 UTC scan (log clean, one line; 6 models and 82 ensemble members in the cities checked for Jan 2; AAA present 3.3345; rbob null is by design) EDGES.md listed seven tradeable candidates; none was traded, calls locked 21:41 UTC. Two weather candidates for Jan 2 (Oklahoma City 68-69 NO at 60c, edge 10c; Chicago 44-45 YES at 6c, edge 5c): not traded under the weather stop rule (lesson 49), which still awaits the owner's decision; Oklahoma City logged without a trade (seq 290; its sources were also split 63.1-64.4 against 71.0-71.4). Three monthly gas candidates (KXAAAGASM-27JAN31 above 3.40, 3.50, 3.60 NO): blocked by open trade seq 285 (one trade per event). Daily gas KXAAAGASD-27JAN02 above 3.3400 YES at 3c (edge 8c): skipped by hand, neighbour 3.3300 has a raw gap of 37.4 (lesson 10); logged without a trade (seq 291). Weekly gas KXAAAGASW-27JAN04 above 3.3400 NO at 48c (edge 7c): skipped, neighbours 3.32 and 3.33 have raw gaps of 34 and 36. No-edge calibration calls: Phoenix Jan 2 64-65 (seq 292), Chicago Jan 2 42-43 (seq 293). Settlements, none a trade: New York Dec 31 46-47 yes (high 47; seq 282), Houston Dec 31 73-74 yes (73; seq 283), Philadelphia Dec 31 46-47 yes (47; seq 284), daily gas Jan 1 above 3.3350 no (AAA 3.3345; seq 287). The New York NO candidate left untraded under the stop rule on Dec 30 would have lost; the gas YES candidate skipped on Dec 31 under lesson 10 would also have lost. The three Jan 1 weather calls (seq 286, 288, 289) were not yet in settled.json. Non-market predictions due Dec 31 were resolved by web search: Tesla Optimus Gen 3 unveil TRUE (seq 7, stated 25%): Tesla posted an official Gen 3 video on Dec 31, the last day of the window, after a month of sessions recording no unveil; a deadline-day release is exactly the case a low-confidence status-quo call misses. FALSE: Florida Starship launch (seq 17, 25%), open-weights model #1 on LMArena text (seq 9, 15%), GPT-6.1 Sol price cut (seq 6, 20%; openai.com/api/pricing could not be fetched from the session, so the verdict rests on price trackers and the launch post). Book unchanged: 57 trades, 56 settled, 26 wins, -$998.62 after fees; weather 51 settled, -$477.35; gas 4 settled, -$416.99 (one open, seq 285); economy 1, -$104.28. Brier: weather 0.2277 vs market 0.2165 over 236 calls; gas 0.1288 vs 0.1174 over 25; all market calls 0.2181 vs 0.2061 over 265. Six trades have settled since the review at 50; the next is due at 75. Both chains verified valid (293 predictions, 282 resolutions). No rule, blend weight or scanner code was changed. Evidence ids in this row are prediction ids, not seq numbers.",
+      "evidence_prediction_ids": [
+        14,
+        15,
+        17,
+        25,
+        294,
+        295,
+        296,
+        299,
+        302,
+        303,
+        304,
+        305
       ],
       "supersedes": null
     }
@@ -9955,19 +10140,27 @@
     },
     {
       "topic": "openai",
-      "resolved": 1,
-      "pct_true": 100.0,
-      "avg_confidence": 10.0,
-      "brier_score": 0.81,
-      "baseline_brier": 0.7225
+      "resolved": 2,
+      "pct_true": 50.0,
+      "avg_confidence": 15.0,
+      "brier_score": 0.425,
+      "baseline_brier": 0.3813
     },
     {
       "topic": "market:gas",
-      "resolved": 24,
-      "pct_true": 54.2,
+      "resolved": 25,
+      "pct_true": 52.0,
       "avg_confidence": 52.1,
-      "brier_score": 0.1234,
-      "baseline_brier": 0.1152
+      "brier_score": 0.1288,
+      "baseline_brier": 0.1174
+    },
+    {
+      "topic": "space",
+      "resolved": 1,
+      "pct_true": 0.0,
+      "avg_confidence": 25.0,
+      "brier_score": 0.0625,
+      "baseline_brier": 0.04
     },
     {
       "topic": "anthropic",
@@ -9979,11 +10172,19 @@
     },
     {
       "topic": "market:weather",
-      "resolved": 233,
-      "pct_true": 38.2,
+      "resolved": 236,
+      "pct_true": 39.0,
       "avg_confidence": 32.4,
-      "brier_score": 0.2248,
-      "baseline_brier": 0.2142
+      "brier_score": 0.2277,
+      "baseline_brier": 0.2165
+    },
+    {
+      "topic": "tesla",
+      "resolved": 1,
+      "pct_true": 100.0,
+      "avg_confidence": 25.0,
+      "brier_score": 0.5625,
+      "baseline_brier": 0.64
     },
     {
       "topic": "market:economy",
@@ -9992,6 +10193,14 @@
       "avg_confidence": 59.0,
       "brier_score": 0.2125,
       "baseline_brier": 0.1439
+    },
+    {
+      "topic": "open-models",
+      "resolved": 1,
+      "pct_true": 0.0,
+      "avg_confidence": 15.0,
+      "brier_score": 0.0225,
+      "baseline_brier": 0.01
     },
     {
       "topic": "apple",
@@ -10029,29 +10238,29 @@
   "scorecard_by_author": [
     {
       "made_by": "claude",
-      "resolved": 274,
-      "brier_score": 0.2137,
-      "baseline_brier": 0.2024
+      "resolved": 282,
+      "brier_score": 0.2158,
+      "baseline_brier": 0.2041
     }
   ],
   "calibration": [
     {
       "band_start": 10,
-      "n": 32,
+      "n": 33,
       "stated_pct": 15.2,
-      "actual_pct": 9.4
+      "actual_pct": 9.1
     },
     {
       "band_start": 20,
-      "n": 65,
-      "stated_pct": 25.0,
-      "actual_pct": 32.3
+      "n": 69,
+      "stated_pct": 24.9,
+      "actual_pct": 33.3
     },
     {
       "band_start": 30,
-      "n": 82,
+      "n": 84,
       "stated_pct": 34.2,
-      "actual_pct": 39.0
+      "actual_pct": 40.5
     },
     {
       "band_start": 40,
@@ -10061,9 +10270,9 @@
     },
     {
       "band_start": 50,
-      "n": 10,
-      "stated_pct": 53.4,
-      "actual_pct": 70.0
+      "n": 11,
+      "stated_pct": 53.2,
+      "actual_pct": 63.6
     },
     {
       "band_start": 60,
@@ -10087,13 +10296,13 @@
   "db_verify": [
     {
       "chain": "predictions",
-      "entries": 289,
+      "entries": 293,
       "valid": true,
       "first_bad_seq": null
     },
     {
       "chain": "resolutions",
-      "entries": 274,
+      "entries": 282,
       "valid": true,
       "first_bad_seq": null
     }
